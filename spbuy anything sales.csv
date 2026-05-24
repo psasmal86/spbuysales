@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,CustomerName,CustomerEmail,Country,ProductID,ProductCategory,ProductName,Quantity,UnitPrice,TotalPrice,SalesRegion
+1,03/23/2024,1959,Kathryn Lee,knightjessica@hotmail.com,Australia,509,Sports,Bicycle,8,263.18,2105.44,East
+2,11/26/2025,1512,Brittney Paul,angelajohnson@hotmail.com,Guyana,607,Furniture,Chair,2,851.07,1702.14,South
+3,03/20/2026,1789,David Taylor,dawnhernandez@mooney-johnson.com,Greece,516,Sports,Bicycle,3,462.96,1388.88,East
+4,12/22/2024,1620,Micheal Kirby,cquinn@hotmail.com,Comoros,699,Clothing,T-Shirt,5,683.77,3418.85,West
+5,09/28/2023,1311,Brooke Brown,dmoss@hotmail.com,Argentina,648,Electronics,Laptop,4,255.17,1020.68,South
+6,05/29/2025,1542,Victor Rodriguez,marciamitchell@sims-herrera.net,Myanmar,538,Clothing,Jeans,9,862.71,7764.39,East
+7,01-11-2024,1689,Marilyn Hamilton,dennisbraun@valentine.com,Spain,655,Beauty,Face Wash,10,736.85,7368.5,South
+8,08/31/2023,1448,George Foley,jeanette02@robinson.info,Bahamas,521,Clothing,Jacket,10,107.48,1074.8,South
+9,11/14/2025,1964,David Dixon,simmonswhitney@martinez.com,Bahamas,637,Sports,Bicycle,8,544.37,4354.96,North
+10,07-02-2023,1935,Stacy Gonzalez,bwillis@madden.com,Trinidad and Tobago,580,Beauty,Lipstick,3,709.29,2127.87,North
+11,12/22/2025,1057,Denise Garrett,charles61@gmail.com,Equatorial Guinea,575,Furniture,Sofa,8,439.58,3516.64,East
+12,04-03-2026,1914,Adrian Francis,fmorris@reynolds.com,Christmas Island,566,Clothing,T-Shirt,6,619.4,3716.4,West
+13,04-03-2024,1920,Connor Butler,lisa92@yahoo.com,Marshall Islands,693,Clothing,T-Shirt,5,799.31,3996.55,South
+14,01/19/2026,1026,Laura Turner,jamesgarcia@ewing.org,Andorra,547,Electronics,Tablet,9,131.39,1182.51,South
+15,08/24/2025,1058,Rhonda Hayes,caldwellshelby@gmail.com,Denmark,543,Beauty,Face Wash,9,117.19,1054.71,East
+16,02/26/2026,1942,Rachel Estrada,jenkinsshannon@yahoo.com,Mozambique,689,Electronics,Phone,3,296.09,888.27,North
+17,10-09-2025,1766,Robert Nelson,michaeledwards@hotmail.com,Norway,545,Beauty,Lipstick,9,619.2,5572.8,North
+18,10-09-2024,1204,Steven Nunez,alexander42@carson-williams.biz,Slovakia (Slovak Republic),575,Clothing,T-Shirt,3,220.02,660.06,North
+19,12/28/2023,1576,Norma Chase,anna62@gmail.com,Falkland Islands (Malvinas),536,Beauty,Cream,7,607.41,4251.87,South
+20,08-07-2024,1831,John Bailey,adoyle@phillips.com,British Indian Ocean Territory (Chagos Archipelago),659,Beauty,Perfume,9,722.53,6502.77,North
+21,01/19/2026,1361,Henry Blackburn,jeffreyvazquez@king.info,Hungary,648,Sports,Bicycle,1,215.92,215.92,North
+22,06-07-2025,1252,Kathleen Strickland,caitlin68@johns-stephens.com,Palestinian Territory,509,Clothing,Jeans,6,218.5,1311,South
+23,10/24/2025,1503,Nicole King,sextonlaura@gmail.com,Palestinian Territory,572,Sports,Football,6,961.92,5771.52,South
+24,07/16/2024,1912,Teresa Rice,greensuzanne@shepherd.com,Gabon,632,Clothing,Shoes,8,119.47,955.76,North
+25,09-04-2023,1062,Martin Burns,jeffrey08@gmail.com,Samoa,678,Clothing,Jacket,9,718.74,6468.66,East
+26,06-03-2023,1238,John Allen,gjames@mccarty.com,Antarctica (the territory South of 60 deg S),623,Beauty,Face Wash,4,798.34,3193.36,South
+27,01-03-2025,1999,Ashley Flores,edgar84@hotmail.com,Wallis and Futuna,567,Sports,Bicycle,1,977.13,977.13,East
+28,04/25/2024,1855,Shannon Robbins,jenniferedwards@hotmail.com,San Marino,520,Electronics,Phone,8,699.94,5599.52,West
+29,04-09-2024,1145,Kaitlin Taylor DDS,joseph62@hotmail.com,Belize,606,Electronics,Phone,5,244.94,1224.7,North
+30,08/14/2025,1480,Larry Hart,etownsend@gmail.com,Swaziland,676,Sports,Football,4,125.31,501.24,South
+31,09/19/2024,1301,Christopher Johnson,nelsonryan@hotmail.com,Monaco,512,Beauty,Lipstick,3,814.87,2444.61,North
+32,01-10-2024,1417,Christopher Hughes,ewright@hotmail.com,Luxembourg,675,Electronics,Headphones,10,414.18,4141.8,South
+33,12-02-2024,1349,Matthew Patel,ccurtis@gmail.com,South Africa,623,Beauty,Face Wash,10,93.47,934.7,West
+34,05/31/2024,1109,Tony Swanson,matthew30@moore-simon.info,Denmark,699,Clothing,Shoes,5,754.22,3771.1,North
+35,07/31/2025,1056,Ashley Scott,michelepierce@lane-dudley.info,Armenia,501,Sports,Cricket Bat,1,958.03,958.03,South
+36,03/30/2025,1932,Casey Skinner,michael66@yahoo.com,Panama,584,Sports,Cricket Bat,6,88.45,530.7,West
+37,10-12-2025,1401,Julia Kelly,amy82@hotmail.com,Syrian Arab Republic,581,Clothing,Jeans,9,501.08,4509.72,North
+38,11/30/2023,1329,Jesse Smith,egriffin@gmail.com,Botswana,576,Electronics,Phone,10,798.06,7980.6,East
+39,11/23/2024,1278,Connor Hays,walkercarolyn@yahoo.com,Egypt,610,Electronics,Laptop,9,855.63,7700.67,West
+40,12/24/2025,1393,Bradley Williamson,sharondickson@yahoo.com,New Caledonia,608,Electronics,Tablet,8,579.11,4632.88,East
+41,01/14/2025,1591,Michael Watts,alyssa50@yahoo.com,Germany,653,Clothing,T-Shirt,3,501.47,1504.41,South
+42,05-10-2024,1115,Timothy Young,ravengreene@baker.com,Niue,677,Electronics,Laptop,6,634.32,3805.92,East
+43,08-12-2025,1801,Reginald Heath,michaelreynolds@gmail.com,Swaziland,539,Clothing,Shoes,10,89.39,893.9,West
+44,12/22/2025,1340,Kathryn Barnett,dennis50@gmail.com,Cayman Islands,572,Beauty,Perfume,1,584.5,584.5,East
+45,07-09-2024,1537,Hailey Wood,todd41@lindsey.biz,Holy See (Vatican City State),578,Sports,Tennis Racket,10,534.82,5348.2,North
+46,12/13/2024,1717,Joshua Walker,drodriguez@howell.net,French Southern Territories,503,Clothing,T-Shirt,9,481.23,4331.07,North
+47,02-04-2025,1554,Richard Gray,curtispadilla@yahoo.com,Iceland,678,Furniture,Chair,8,248.37,1986.96,South
+48,11-02-2024,1094,Emily Grimes,paul81@salazar-jones.com,Portugal,648,Electronics,Phone,10,987.48,9874.8,North
+49,10-01-2025,1618,Charlene Saunders,dawn29@parrish.com,Argentina,636,Furniture,Sofa,5,721.47,3607.35,South
+50,08/31/2024,1263,Jeffery Silva,andrew61@yahoo.com,Greece,525,Furniture,Table,3,616.05,1848.15,South
+51,04/23/2026,1882,Brandy Robertson,cooperleslie@hotmail.com,Guadeloupe,597,Furniture,Chair,4,899.66,3598.64,South
+52,04-03-2025,1192,Andrew Dunlap,rita68@yahoo.com,Azerbaijan,545,Clothing,Shoes,1,751.48,751.48,East
+53,12/14/2025,1580,Brent Mahoney,joshua20@yahoo.com,Cook Islands,501,Clothing,T-Shirt,8,909.59,7276.72,West
+54,11-05-2023,1631,Susan Davis,kimberly58@bean.com,Isle of Man,584,Sports,Cricket Bat,4,138.01,552.04,East
+55,01-06-2026,1415,Alex Lucas,timothy81@gmail.com,Bosnia and Herzegovina,589,Sports,Cricket Bat,8,300.04,2400.32,North
+56,10/26/2025,1007,Mr. Patrick Cooper,ptaylor@gmail.com,Ethiopia,524,Sports,Bicycle,3,680.66,2041.98,North
+57,09-05-2024,1611,Amy Hebert,chernandez@yahoo.com,Timor-Leste,620,Sports,Football,1,258.94,258.94,West
+58,03-05-2024,1797,Stuart Macias,reillywilliam@yahoo.com,Spain,510,Clothing,T-Shirt,1,815.02,815.02,South
+59,12/22/2024,1013,Jeffrey Gibson,westdonna@yahoo.com,Iceland,500,Clothing,Jacket,5,263.62,1318.1,West
+60,05/22/2024,1465,Jennifer Aguirre,ian61@hotmail.com,Ecuador,618,Electronics,Tablet,7,912.7,6388.9,West
+61,11/15/2025,1241,Laura Villa,heatherfuller@gmail.com,Guernsey,500,Electronics,Tablet,6,940.33,5641.98,South
+62,02/14/2024,1362,Shelley Brown,warnerkristen@rodriguez.com,Kiribati,525,Beauty,Perfume,6,285.78,1714.68,West
+63,06/20/2025,1458,Kimberly Delgado,kathleen04@yahoo.com,Afghanistan,690,Beauty,Cream,10,770.18,7701.8,North
+64,04-04-2025,1416,Sharon Robles,perezshawna@hart.net,Congo,699,Clothing,T-Shirt,5,641.4,3207,West
+65,02-11-2025,1804,Christopher Smith,stevenwalker@hotmail.com,Georgia,563,Clothing,Jeans,7,428.91,3002.37,South
+66,02/25/2024,1441,Joshua Evans,carternorma@thompson.net,Palestinian Territory,528,Beauty,Lipstick,9,424.41,3819.69,North
+67,01/25/2024,1602,Jennifer Kaufman,sylviagonzalez@nelson-sawyer.com,Nepal,558,Electronics,Headphones,5,611.66,3058.3,South
+68,07-04-2024,1560,Brian Gibson,heather45@wise.com,China,651,Beauty,Face Wash,9,438.69,3948.21,North
+69,03/15/2025,1838,Jennifer Thompson,vmichael@hotmail.com,Cayman Islands,645,Clothing,Shoes,10,984.78,9847.8,South
+70,03-03-2024,1330,Edwin Russo,sclarke@villegas-caldwell.net,Sierra Leone,533,Clothing,Jacket,4,396.35,1585.4,North
+71,07/29/2025,1373,Shelly Mata,dstewart@martin.com,French Guiana,581,Electronics,Tablet,4,998.47,3993.88,South
+72,02/21/2024,1961,Kathleen Harmon,rhicks@rivera-moore.info,Gabon,640,Beauty,Lipstick,10,245.86,2458.6,North
+73,08-06-2023,1355,Jordan Lewis,wchapman@hodge-martin.net,Saint Martin,567,Sports,Bicycle,7,699.59,4897.13,South
+74,09-06-2023,1899,Lauren Hobbs,gsmith@gmail.com,Northern Mariana Islands,591,Furniture,Sofa,9,116.12,1045.08,East
+75,09-06-2023,1745,Aaron Morrison,tinapowell@yahoo.com,Peru,574,Electronics,Phone,5,546.5,2732.5,East
+76,01-06-2024,1759,Daniel Brown,davisrachel@yahoo.com,Burkina Faso,560,Sports,Football,7,858.57,6009.99,West
+77,09/14/2024,1911,Ryan Duran,tammy02@hotmail.com,China,549,Beauty,Perfume,2,115.15,230.3,South
+78,09/20/2023,1076,Elizabeth Reed,tcollins@holland-smith.com,Macedonia,520,Sports,Tennis Racket,4,140.43,561.72,East
+79,01-10-2024,1342,Lori Thompson,steeleoscar@gmail.com,Tokelau,530,Clothing,Shoes,9,711.86,6406.74,East
+80,08-10-2023,1609,Christine Hicks,yhenry@copeland.com,Indonesia,546,Sports,Cricket Bat,4,118.44,473.76,South
+81,09-02-2024,1174,Cody Figueroa,owood@mcclain.org,Croatia,500,Clothing,Jeans,2,730.41,1460.82,East
+82,10/14/2024,1303,Steven Walker,bauerjennifer@hotmail.com,Lao People's Democratic Republic,599,Clothing,Jeans,2,189.1,378.2,West
+83,11/25/2025,1416,Tasha Bailey,dgoodman@hotmail.com,Botswana,581,Clothing,Shoes,1,851.96,851.96,West
+84,05/29/2023,1740,Deborah Rodriguez,christina31@hotmail.com,Brunei Darussalam,538,Furniture,Table,9,539.53,4855.77,North
+85,09-10-2023,1104,Lee Fry,smithmatthew@nichols-gomez.com,Ghana,565,Beauty,Cream,5,638.3,3191.5,East
+86,11/20/2025,1218,Russell Berry,ebrown@yahoo.com,Montserrat,564,Furniture,Chair,4,354.32,1417.28,South
+87,01/18/2026,1072,Jason Novak,john24@yahoo.com,San Marino,604,Sports,Tennis Racket,6,397.72,2386.32,South
+88,03/24/2024,1313,Robert Odom,tapiajerome@santos.com,Niue,607,Furniture,Sofa,10,230.1,2301,North
+89,01-05-2025,1767,Mike Hill,fernandoroberts@luna-glass.com,Latvia,614,Sports,Tennis Racket,6,892.22,5353.32,South
+90,01/27/2025,1950,Kathryn Sanchez,dylanramirez@yahoo.com,Kyrgyz Republic,589,Sports,Football,8,235.78,1886.24,West
+91,03/26/2024,1027,Barbara Martinez,ddiaz@alexander.com,Andorra,686,Beauty,Lipstick,3,505.6,1516.8,South
+92,01/20/2024,1872,Leslie Smith,johnhardy@hotmail.com,Tunisia,627,Electronics,Phone,6,748.11,4488.66,South
+93,08/14/2024,1177,Holly Jones,william80@hotmail.com,India,653,Furniture,Table,2,156.63,313.26,West
+94,04-10-2026,1748,Jennifer Powell,lisa02@guzman.com,Falkland Islands (Malvinas),510,Furniture,Table,3,318.21,954.63,South
+95,12/23/2024,1734,Sharon Rivera,raymond26@hotmail.com,Wallis and Futuna,621,Beauty,Lipstick,5,195.09,975.45,West
+96,03-08-2025,1610,Alexis Simon,randy12@rodriguez.net,Saint Lucia,518,Clothing,Shoes,7,124.57,871.99,West
+97,03-10-2025,1169,Deborah Jimenez,ufisher@johnson-odonnell.com,United Arab Emirates,678,Electronics,Laptop,1,528.86,528.86,South
+98,11/22/2023,1506,James Owens,iross@hotmail.com,Canada,631,Electronics,Headphones,10,106.24,1062.4,South
+99,07/29/2024,1061,Amanda Barnes,nicholsonjason@gilbert-sanchez.biz,Malaysia,679,Electronics,Laptop,1,462.95,462.95,East
+100,05/13/2025,1191,Jamie Curtis,walkermaria@williams.info,Benin,603,Beauty,Lipstick,8,659.87,5278.96,North
+101,01/23/2024,1710,Shari Thompson,travisbuchanan@gutierrez-gonzales.com,Tokelau,514,Clothing,Jeans,1,858.33,858.33,East
+102,11/22/2024,1839,James Horn,david59@salas.com,Switzerland,691,Electronics,Headphones,6,376.45,2258.7,South
+103,11/15/2023,1071,Diane King,rherman@adams.org,Mali,606,Electronics,Tablet,9,497.13,4474.17,East
+104,09-07-2023,1793,Nicholas Sexton,baxteranthony@yahoo.com,Lao People's Democratic Republic,529,Clothing,Shoes,1,113.34,113.34,South
+105,07/16/2023,1092,Ms. Crystal Huang MD,smithwilliam@gonzalez-gibson.net,Malawi,526,Furniture,Chair,1,390.98,390.98,South
+106,04/26/2025,1607,Christine Schaefer,wbrooks@hotmail.com,Suriname,655,Beauty,Lipstick,4,794.33,3177.32,South
+107,03/26/2025,1665,Ronald Walker,megan17@yahoo.com,Cape Verde,680,Beauty,Cream,4,512.99,2051.96,North
+108,08-07-2023,1107,Nancy Carroll,danny97@yahoo.com,Cameroon,693,Furniture,Table,10,630.79,6307.9,South
+109,11/18/2023,1693,Mr. Antonio Lopez,mckenziejenkins@rodriguez.com,Cambodia,516,Electronics,Headphones,9,326.99,2942.91,West
+110,05-10-2025,1152,Joy Alexander,fquinn@gill-freeman.com,Cyprus,634,Furniture,Sofa,3,417.94,1253.82,East
+111,11/22/2024,1175,Cheryl Nelson,ronald66@yahoo.com,France,676,Furniture,Table,8,106.35,850.8,East
+112,08/19/2023,1680,Kathy Maxwell,john24@gmail.com,Northern Mariana Islands,667,Furniture,Sofa,1,971.32,971.32,North
+113,09-07-2024,1721,Timothy Dennis,atkinschristina@warren.org,Mauritius,522,Electronics,Headphones,1,695.22,695.22,South
+114,10-07-2024,1059,Andrew Davis,fryejason@yahoo.com,Mongolia,612,Furniture,Chair,8,543,4344,West
+115,05/28/2025,1121,Amy Ashley,gregoryperry@yahoo.com,Mauritania,572,Electronics,Tablet,5,55.37,276.85,East
+116,01/14/2024,1325,Isaac Smith,tayloramber@lara.com,Oman,582,Sports,Football,6,933.88,5603.28,West
+117,03-02-2025,1513,Sarah Parker,mking@yahoo.com,San Marino,543,Furniture,Chair,6,526.57,3159.42,West
+118,04-07-2026,1912,Jennifer Werner,xbrown@hotmail.com,Czech Republic,561,Sports,Cricket Bat,9,85.46,769.14,North
+119,07/30/2025,1335,Jennifer Robinson,harrisonkristen@cannon.com,Cayman Islands,510,Sports,Football,1,610.15,610.15,North
+120,09-12-2024,1142,Patrick Gonzales,lrobertson@yahoo.com,United States of America,583,Clothing,Shoes,7,412.59,2888.13,North
+121,01/30/2026,1256,Jennifer Dawson,vbrooks@yahoo.com,Namibia,669,Furniture,Sofa,6,405.33,2431.98,East
+122,08-11-2025,1893,Brittany Hood,blairpamela@hotmail.com,Morocco,664,Furniture,Table,2,126.67,253.34,South
+123,10-07-2024,1263,Nichole Davis,rpage@harmon.com,Estonia,603,Beauty,Face Wash,4,887.24,3548.96,East
+124,07-04-2023,1051,Gary Miller,jessicafitzpatrick@garcia-ellis.com,Turkmenistan,525,Electronics,Laptop,9,546.89,4922.01,West
+125,03-05-2025,1135,Felicia Woodward,bwilkerson@yahoo.com,Tunisia,645,Clothing,T-Shirt,10,878.49,8784.9,South
+126,12/25/2025,1068,David Torres,jacksoncheryl@hoffman-brooks.com,Brazil,690,Beauty,Cream,2,772,1544,West
+127,12/14/2024,1822,Stacey Oneill,pattonsarah@hotmail.com,Samoa,524,Sports,Tennis Racket,8,334.11,2672.88,North
+128,10-11-2024,1795,Cynthia Chavez,jesse12@potts.com,Zimbabwe,629,Clothing,T-Shirt,9,784.52,7060.68,North
+129,09-03-2024,1090,Wendy Young,zjones@gutierrez-robinson.net,Falkland Islands (Malvinas),583,Beauty,Lipstick,4,366.34,1465.36,South
+130,09/20/2025,1457,Kenneth Goodman,tfoster@hotmail.com,Bouvet Island (Bouvetoya),635,Electronics,Headphones,8,995.31,7962.48,East
+131,02/18/2024,1405,Timothy Smith,ysummers@arias-wilson.com,Gibraltar,612,Furniture,Sofa,6,177.67,1066.02,South
+132,08/13/2025,1673,Ryan Turner V,josephandrade@spencer.com,Bangladesh,675,Clothing,Jeans,8,947.61,7580.88,South
+133,05/20/2025,1030,Matthew Bender,rodriguezrachel@yahoo.com,Palestinian Territory,625,Electronics,Headphones,9,805.53,7249.77,South
+134,09/27/2024,1960,Alexander Smith DDS,robinhansen@stanley-ramirez.com,Malta,683,Sports,Tennis Racket,7,802.33,5616.31,West
+135,02/18/2024,1719,Mark Garcia,amy28@myers-rodriguez.com,Zambia,648,Beauty,Cream,2,88.69,177.38,South
+136,12-02-2024,1104,Robin Gibbs,jamesprice@gmail.com,Djibouti,641,Electronics,Headphones,5,389,1945,West
+137,08-11-2023,1279,Lori Ford,donaldwhite@trevino-moore.com,Marshall Islands,571,Sports,Tennis Racket,2,372.4,744.8,South
+138,05/25/2025,1982,Rodney Wong,daniel13@hotmail.com,Cook Islands,691,Sports,Cricket Bat,2,856.38,1712.76,South
+139,01/30/2024,1564,Ashley Reynolds,fnelson@wolfe-hale.com,Comoros,657,Sports,Football,10,738.27,7382.7,East
+140,06/18/2023,1017,Joseph Walker,amandahernandez@gmail.com,Andorra,552,Furniture,Sofa,1,680.92,680.92,South
+141,09-06-2023,1186,Michael Heath,lisa09@yahoo.com,Greece,651,Clothing,Jeans,3,543.44,1630.32,North
+142,03/17/2026,1636,Brandy Cook,joseph14@gmail.com,Mozambique,527,Furniture,Chair,2,717.41,1434.82,North
+143,11/17/2025,1414,Ryan Waters,devin14@figueroa-walker.com,Turkey,528,Sports,Tennis Racket,5,955.51,4777.55,East
+144,08/26/2024,1430,Arthur Howard,wangrobert@gmail.com,Turkmenistan,694,Sports,Bicycle,5,840.97,4204.85,East
+145,04/19/2024,1413,Sean Drake,markpatrick@schmitt.net,Estonia,621,Clothing,Jacket,10,483.22,4832.2,North
+146,10/30/2023,1373,Patricia Barrett,rebecca18@davis.biz,San Marino,543,Furniture,Chair,2,778.49,1556.98,East
+147,12/14/2025,1355,Jeffrey Elliott,dyerbenjamin@gmail.com,Saint Pierre and Miquelon,589,Electronics,Tablet,2,635.26,1270.52,East
+148,05/27/2023,1865,John Browning,lbowman@yahoo.com,Thailand,608,Electronics,Phone,6,282.25,1693.5,West
+149,05/21/2024,1009,Timothy Anderson,jeffreygrant@hotmail.com,Zambia,622,Furniture,Desk,6,296.62,1779.72,West
+150,12-06-2025,1012,Michelle Perkins,andrew58@gmail.com,Togo,578,Sports,Cricket Bat,6,646.02,3876.12,North
+151,12/22/2023,1178,Lindsey Golden,ryan94@hotmail.com,Norfolk Island,510,Clothing,T-Shirt,7,215.56,1508.92,East
+152,09/29/2024,1764,Thomas Dominguez,james36@gmail.com,Cape Verde,602,Sports,Bicycle,1,965.54,965.54,West
+153,11/16/2023,1838,Mary Roberts,wattsgary@paul-horne.com,Bahamas,550,Furniture,Desk,5,80.69,403.45,South
+154,01/23/2026,1052,Crystal Jenkins,barnespeter@flowers.net,Latvia,689,Beauty,Lipstick,3,660.69,1982.07,North
+155,08/21/2025,1139,Larry Alexander,sarahsmith@winters-estrada.com,Ukraine,516,Sports,Cricket Bat,4,737.08,2948.32,North
+156,07-03-2025,1608,Mary Stevens,taylortina@booker-jennings.com,Isle of Man,571,Furniture,Chair,10,564.32,5643.2,West
+157,09/20/2025,1143,Becky Smith,christopherjimenez@ruiz-robinson.com,Latvia,556,Furniture,Desk,3,408.15,1224.45,South
+158,03-08-2026,1330,Phillip Hall,chelsea02@kim.org,Swaziland,670,Beauty,Face Wash,1,788.36,788.36,North
+159,04/21/2026,1962,Nicole Williams,rdavis@smith.info,Sudan,567,Electronics,Tablet,5,846.6,4233,South
+160,09/16/2023,1423,Tyler Castillo,reneepace@bowen-gill.biz,Syrian Arab Republic,590,Beauty,Face Wash,5,765.13,3825.65,South
+161,02-12-2025,1165,Scott Hess,baileythomas@hotmail.com,Liechtenstein,512,Clothing,Shoes,3,210.78,632.34,East
+162,04-07-2024,1714,Alexander Gonzalez,kaitlin96@gmail.com,Japan,511,Furniture,Table,6,73.39,440.34,North
+163,02/24/2025,1718,Vanessa Schneider,brianeaton@lambert.com,Kuwait,565,Electronics,Tablet,2,221.93,443.86,North
+164,01-06-2026,1464,Joseph Howard,juliejohnson@cobb.com,French Guiana,573,Beauty,Cream,8,165.43,1323.44,North
+165,05/14/2024,1989,Haley Martin,desiree97@wilson.com,Cambodia,620,Electronics,Headphones,3,286.53,859.59,South
+166,08/22/2025,1253,Joshua Ingram,kevinbender@gmail.com,Wallis and Futuna,629,Furniture,Chair,5,388.11,1940.55,West
+167,12/27/2023,1901,Stephanie Chambers,jgonzales@gould-bond.biz,Netherlands Antilles,575,Clothing,Jeans,3,997.17,2991.51,North
+168,06-03-2023,1679,Gavin Johnston,fmorgan@huff-bray.biz,Romania,664,Sports,Bicycle,4,109.15,436.6,South
+169,04-02-2026,1939,Sheena Garrison,bradley63@carpenter.com,Kazakhstan,541,Clothing,Shoes,4,611.83,2447.32,East
+170,05-06-2024,1480,Melissa Weaver,valerie88@yahoo.com,Morocco,624,Clothing,Jeans,6,242.14,1452.84,South
+171,10/19/2024,1866,Marie Williams,wdavis@young.org,Saint Vincent and the Grenadines,599,Furniture,Table,4,202.42,809.68,East
+172,05/21/2024,1407,Amy Martinez,apoole@gmail.com,Iceland,521,Beauty,Lipstick,10,198.06,1980.6,South
+173,12/20/2023,1371,Terry Barnes PhD,piercelinda@dunn.com,Seychelles,519,Sports,Tennis Racket,7,836.13,5852.91,North
+174,12-10-2025,1052,Jennifer Bennett,omaxwell@hotmail.com,China,539,Clothing,Jeans,4,507.87,2031.48,East
+175,12-06-2025,1262,Brandon Brown,ewright@nguyen.com,Mozambique,630,Clothing,Shoes,9,872.87,7855.83,South
+176,05-03-2026,1841,Dana Brown,ppatterson@gmail.com,Tonga,677,Electronics,Headphones,5,363.95,1819.75,North
+177,06/23/2023,1504,Teresa Berry,gonzalezbrittany@yahoo.com,Guyana,521,Electronics,Laptop,6,365.09,2190.54,North
+178,08-12-2025,1434,Scott Davis,jasmine48@yahoo.com,Vietnam,571,Beauty,Cream,6,954.6,5727.6,South
+179,01-06-2025,1140,Brian Hernandez,yreyes@leon-blake.com,Namibia,614,Beauty,Cream,10,967.43,9674.3,North
+180,06/20/2024,1553,Chad Schneider,brianbrown@moore.org,Egypt,535,Furniture,Desk,5,811.39,4056.95,West
+181,07-06-2023,1643,Sarah Charles,carriegarcia@brown.com,Botswana,547,Clothing,Shoes,3,271.2,813.6,East
+182,09-07-2024,1706,Brianna Martin,eric17@yahoo.com,Morocco,629,Electronics,Laptop,6,661.78,3970.68,West
+183,04-10-2026,1961,David White,jay48@hotmail.com,Oman,511,Clothing,Shoes,6,223.01,1338.06,East
+184,05/18/2025,1943,Jessica Watson,eanderson@franklin-daniel.com,Chad,566,Furniture,Chair,10,197.97,1979.7,East
+185,01/17/2026,1969,Jose Johnson,brendapatterson@bradley-jarvis.com,Pakistan,604,Electronics,Headphones,5,951.32,4756.6,North
+186,09/25/2025,1750,Joseph Hicks,larry67@smith.com,Oman,673,Sports,Bicycle,2,103.06,206.12,North
+187,09-11-2024,1057,Paula Cook,chavezlaura@hotmail.com,Switzerland,603,Furniture,Sofa,8,469.29,3754.32,West
+188,05/30/2025,1087,Collin Allen,agreen@gmail.com,Myanmar,574,Electronics,Phone,6,303.18,1819.08,East
+189,12-06-2025,1270,Breanna Wolf,mckayamy@gmail.com,Tanzania,650,Furniture,Chair,6,839.58,5037.48,East
+190,02/17/2026,1775,James Jackson MD,alex10@burns.info,Burkina Faso,627,Clothing,Shoes,3,192.85,578.55,East
+191,02-02-2024,1262,Carl Hall,charles40@yahoo.com,Barbados,590,Clothing,Jeans,2,118.77,237.54,South
+192,11/13/2023,1871,Leah Garcia,imcgee@yahoo.com,Uganda,660,Beauty,Cream,9,894.46,8050.14,South
+193,12-10-2025,1997,Daniel Wilson,nscott@gmail.com,British Virgin Islands,700,Sports,Football,8,481.92,3855.36,North
+194,05/24/2023,1126,Tyler Vance,washingtonsusan@mccormick.biz,Armenia,513,Beauty,Lipstick,5,793.63,3968.15,North
+195,08/23/2024,1871,Erica Browning,richardsoneric@smith.com,Andorra,557,Electronics,Headphones,9,962.24,8660.16,East
+196,06/26/2024,1753,Madeline Morton,yhobbs@gmail.com,Niger,540,Clothing,T-Shirt,2,258,516,North
+197,07/25/2023,1793,Amy Hoffman,marshallsteven@hotmail.com,Paraguay,604,Electronics,Headphones,9,197.9,1781.1,East
+198,07/26/2023,1476,Christopher Hunter,sanchezfrancis@bell-parker.com,Martinique,607,Clothing,Shoes,6,535.13,3210.78,South
+199,08/15/2023,1704,Wendy Clark,michael92@rush.com,Denmark,699,Sports,Tennis Racket,4,116.41,465.64,South
+200,03/30/2026,1944,Dustin Bishop,gordonamber@holland-gibson.biz,Bangladesh,668,Beauty,Face Wash,5,917.59,4587.95,West
+201,10/19/2023,1943,Michael Robinson,chadmeza@potts.com,Antigua and Barbuda,668,Beauty,Perfume,10,602.78,6027.8,West
+202,10/20/2024,1048,Matthew Evans,tatematthew@parker-silva.net,Vietnam,541,Clothing,Jacket,8,802.37,6418.96,North
+203,02-03-2024,1280,Leonard Baxter,brownrichard@sullivan-martinez.info,Saint Lucia,517,Clothing,Jeans,10,872.5,8725,South
+204,05/30/2025,1669,Kenneth Hodges,cookderek@gmail.com,New Zealand,533,Clothing,Shoes,7,490.68,3434.76,South
+205,08/15/2023,1757,Regina Castillo,jonesjames@gmail.com,Sweden,690,Furniture,Table,4,309.96,1239.84,East
+206,07-07-2024,1165,Robert Perez,julie23@gmail.com,Kiribati,693,Beauty,Cream,10,178.5,1785,North
+207,09-03-2024,1289,Aaron Schaefer,donalddavis@gmail.com,Uganda,582,Beauty,Perfume,6,814.94,4889.64,West
+208,01/30/2026,1898,Pamela Garcia,jenkinsmichele@richardson.com,United States Virgin Islands,549,Electronics,Tablet,2,153.95,307.9,East
+209,03-06-2025,1601,Douglas Mcdonald,victoriakim@robbins.com,Falkland Islands (Malvinas),561,Furniture,Desk,9,511.74,4605.66,North
+210,01-09-2026,1930,Valerie Baldwin,donaustin@yahoo.com,Jordan,511,Sports,Bicycle,4,802.85,3211.4,North
+211,08-12-2023,1551,Stanley Sparks,melissadiaz@yahoo.com,Comoros,540,Electronics,Laptop,7,579.31,4055.17,East
+212,07/15/2023,1739,John Stevens,april04@arias.com,Nauru,624,Beauty,Lipstick,3,139.15,417.45,West
+213,04/17/2024,1372,Steven Parker,gshepherd@hotmail.com,Norfolk Island,541,Beauty,Cream,9,790.53,7114.77,East
+214,03-04-2026,1193,Joseph Berg,contrerasrobert@chase.com,Jersey,634,Electronics,Headphones,6,202.16,1212.96,East
+215,05/14/2025,1829,Brittany Dixon,leeshannon@thomas.com,Guernsey,574,Sports,Bicycle,6,811.96,4871.76,South
+216,11-07-2023,1413,Jonathan Long,irodriguez@ross.com,Norfolk Island,551,Furniture,Table,5,99.95,499.75,West
+217,12-09-2025,1462,Bobby Gonzalez,casey66@blake.com,Papua New Guinea,576,Furniture,Chair,3,564.52,1693.56,West
+218,12-02-2024,1790,Amy Underwood,leeshannon@gallegos.com,Japan,548,Electronics,Headphones,5,138.11,690.55,South
+219,09/18/2023,1643,Kristin Norton MD,robin00@hotmail.com,French Guiana,603,Clothing,Shoes,9,453.6,4082.4,West
+220,02/27/2026,1865,Jeff Reilly,johnsonlinda@gmail.com,Heard Island and McDonald Islands,642,Electronics,Tablet,2,61.93,123.86,West
+221,12/15/2024,1664,John Herrera,robertsjoshua@mcknight-wright.net,Saint Lucia,596,Sports,Tennis Racket,3,434.33,1302.99,East
+222,05-11-2024,1997,Aaron Goodman,kathrynjohns@hotmail.com,Morocco,586,Electronics,Tablet,9,736.8,6631.2,North
+223,03-08-2025,1784,Javier Patel,hfisher@stone-mendoza.net,Montenegro,591,Furniture,Desk,6,497.82,2986.92,South
+224,07-04-2025,1924,Jacqueline Torres,khall@hotmail.com,Burkina Faso,606,Furniture,Desk,8,947.59,7580.72,West
+225,06-12-2025,1719,Harold Freeman,christopher88@yahoo.com,Moldova,646,Sports,Cricket Bat,4,377.62,1510.48,West
+226,09/30/2025,1547,Warren Clark,aaronthomas@davis-cooper.info,Iran,659,Sports,Football,10,512.39,5123.9,East
+227,01/20/2024,1590,Holly Bell,bassjustin@yahoo.com,Andorra,606,Beauty,Face Wash,1,366.05,366.05,East
+228,07/23/2023,1234,Kelsey Fields,zacharyallen@yahoo.com,Chad,576,Sports,Cricket Bat,8,788.54,6308.32,South
+229,09-08-2025,1163,Donna Ruiz,leelynch@powers.com,Aruba,540,Clothing,Shoes,1,784.42,784.42,East
+230,07-04-2025,1238,Juan Collins,romeromichael@yahoo.com,French Polynesia,699,Sports,Tennis Racket,4,342.39,1369.56,West
+231,12/28/2023,1116,Stephen Fisher,natalieperez@bailey.com,France,669,Beauty,Cream,5,988.76,4943.8,East
+232,05-05-2024,1532,Aaron Gillespie,jacksonlatasha@evans.com,Malawi,699,Sports,Cricket Bat,6,196.37,1178.22,East
+233,11/19/2023,1069,Stephanie Gray,michaelcoleman@lee-knight.com,Nepal,697,Furniture,Desk,10,935.14,9351.4,South
+234,03/29/2025,1782,Tammy Smith,webbsara@lane-green.info,Norway,624,Sports,Cricket Bat,3,595.65,1786.95,East
+235,11/13/2025,1297,Sean Wilson,ybryan@hotmail.com,New Caledonia,637,Electronics,Tablet,1,647.56,647.56,West
+236,06-06-2024,1460,Elizabeth Clark,sprice@hotmail.com,South Africa,571,Furniture,Sofa,8,787,6296,East
+237,11-09-2023,1147,Jason Christian,marshallmanuel@gmail.com,Argentina,568,Electronics,Headphones,2,611.04,1222.08,North
+238,12/21/2024,1576,Angela Hunt,meganrichards@miller.org,Poland,661,Clothing,Shoes,3,123.64,370.92,South
+239,05-12-2023,1353,Douglas Perez,george89@meyers-thompson.com,Guatemala,692,Clothing,Jacket,5,754.16,3770.8,South
+240,03-05-2026,1299,Melanie Perez,vrodriguez@yahoo.com,French Polynesia,676,Sports,Football,1,985.98,985.98,South
+241,05/24/2024,1636,Kimberly Merritt,jenniferbrown@stewart-cooper.biz,Andorra,519,Electronics,Headphones,10,691.55,6915.5,North
+242,11-10-2025,1695,Tammy Lee,pharmon@gmail.com,Faroe Islands,533,Beauty,Face Wash,2,289.59,579.18,North
+243,10-11-2025,1124,Kathy Trujillo,nataliecummings@gmail.com,Cote d'Ivoire,575,Furniture,Sofa,2,159.69,319.38,North
+244,06/20/2025,1385,Jennifer Adams,evansjustin@hotmail.com,Greenland,590,Sports,Cricket Bat,3,186.33,558.99,South
+245,04/13/2025,1282,Andrew Young,jenniferthompson@ross.com,Algeria,679,Furniture,Desk,6,698.58,4191.48,West
+246,04/15/2025,1135,Antonio Garcia,ooliver@yahoo.com,Afghanistan,551,Sports,Bicycle,3,133.86,401.58,North
+247,07/25/2025,1974,Jessica Rivera,huffmanryan@hotmail.com,Antarctica (the territory South of 60 deg S),508,Clothing,Jacket,1,81.17,81.17,East
+248,10/27/2024,1260,Andrea Price,daniel11@lambert-harmon.com,Ireland,696,Clothing,Jeans,8,185.07,1480.56,South
+249,12-10-2023,1966,Ana Parker,michael68@becker.com,Senegal,561,Furniture,Table,7,177.4,1241.8,North
+250,04/25/2024,1280,Patrick Miles,chadprice@yahoo.com,Jordan,540,Clothing,T-Shirt,7,524.83,3673.81,North
+251,04-09-2026,1440,Amy Frazier,mayholly@hotmail.com,Georgia,500,Beauty,Cream,8,943.75,7550,North
+252,12/31/2025,1183,Alejandro Garcia,mikecarey@macdonald.com,Jersey,672,Furniture,Table,5,293.97,1469.85,East
+253,09/20/2025,1179,Todd Mora,fisherjoseph@yahoo.com,Trinidad and Tobago,643,Electronics,Tablet,8,623.98,4991.84,East
+254,04/18/2025,1553,Carla Morgan,hlarson@gmail.com,Bosnia and Herzegovina,678,Beauty,Face Wash,5,953.3,4766.5,East
+255,08/30/2025,1893,Derrick Cole,kathleenmiller@franklin.com,Turkey,695,Clothing,Jeans,4,873.19,3492.76,West
+256,10-07-2023,1883,Melissa Bennett,ashley81@hotmail.com,Palau,607,Sports,Bicycle,3,61.13,183.39,West
+257,11-03-2024,1398,Mark Moore,hamiltonlonnie@gmail.com,Slovenia,692,Sports,Tennis Racket,9,825.6,7430.4,North
+258,04/19/2025,1807,Douglas Page,sandrareeves@gmail.com,Christmas Island,693,Electronics,Headphones,10,123.31,1233.1,North
+259,03/20/2025,1184,Jose Daniels,david26@dennis-collins.com,Cape Verde,540,Furniture,Table,2,781.48,1562.96,North
+260,04/28/2025,1997,Brandi Ramirez,dcarter@blackwell.com,British Indian Ocean Territory (Chagos Archipelago),510,Clothing,Jeans,7,411.96,2883.72,South
+261,04-09-2026,1452,Christopher Wright,pettylarry@barker.com,Panama,683,Sports,Tennis Racket,9,662.41,5961.69,West
+262,04/15/2025,1272,Hannah Wood,joshua35@anderson-waters.com,Botswana,579,Beauty,Perfume,7,211.77,1482.39,North
+263,01/19/2026,1030,Peter Davis,ymcintosh@gmail.com,Norway,628,Beauty,Face Wash,7,142.97,1000.79,West
+264,07/30/2023,1240,Becky Robinson,alan09@yahoo.com,Iran,537,Sports,Bicycle,10,267.88,2678.8,North
+265,10-12-2023,1096,Patricia Merritt,jeremy59@harrington.com,Monaco,611,Clothing,T-Shirt,1,476.15,476.15,West
+266,07/13/2023,1414,Ricky Robertson,hcontreras@petty.org,Samoa,540,Furniture,Desk,10,718.47,7184.7,West
+267,11-03-2023,1526,Jessica Thompson,dwayne93@koch.com,Niger,599,Furniture,Chair,3,673.89,2021.67,North
+268,03/22/2026,1114,Paul White,mark68@gmail.com,Christmas Island,556,Furniture,Desk,1,978.25,978.25,West
+269,01/23/2025,1075,Jennifer Wolfe,georgeparker@gmail.com,Saint Kitts and Nevis,591,Clothing,Shoes,5,145.55,727.75,North
+270,05-06-2026,1512,Zachary Ward,allendavid@gmail.com,Afghanistan,545,Clothing,Jeans,3,864.89,2594.67,East
+271,02/13/2026,1282,Brenda Hall,rodriguezdavid@williams.com,Georgia,662,Sports,Bicycle,8,294.23,2353.84,West
+272,12-02-2025,1946,David Mendez,cross@hotmail.com,Luxembourg,619,Clothing,Jeans,8,63.03,504.24,North
+273,02/28/2024,1357,Michael Hodges,coffeychristopher@gonzales.com,Christmas Island,501,Sports,Cricket Bat,8,878.68,7029.44,North
+274,01/15/2025,1818,Gregory Williams,schaeferchristine@clark.com,Spain,628,Electronics,Phone,9,436.03,3924.27,West
+275,03/27/2025,1003,Joe Morales,mmiller@murray.org,Philippines,584,Electronics,Headphones,8,347.49,2779.92,South
+276,11-11-2023,1730,Elizabeth Wright,iorozco@yahoo.com,Senegal,688,Clothing,Shoes,1,359.73,359.73,South
+277,09-06-2025,1288,Aaron Benjamin,qarroyo@gmail.com,Mayotte,608,Electronics,Phone,2,835.65,1671.3,West
+278,08/15/2024,1911,Thomas Goodwin,mitchell14@gilmore.com,Isle of Man,599,Beauty,Face Wash,6,503.75,3022.5,East
+279,04-04-2024,1767,Stacy Estes,toddford@cook-hayes.net,British Indian Ocean Territory (Chagos Archipelago),593,Furniture,Table,5,982.28,4911.4,North
+280,04/26/2025,1764,Alex Steele,delacruzdiana@yahoo.com,Uzbekistan,548,Clothing,Jacket,6,534.09,3204.54,South
+281,10-02-2025,1071,Joyce Martinez,bobby44@hall.com,Svalbard & Jan Mayen Islands,668,Clothing,Jeans,7,258.98,1812.86,West
+282,09/28/2024,1318,Kathleen Garcia,kimberly32@hotmail.com,Korea,658,Sports,Cricket Bat,3,559.53,1678.59,East
+283,02/22/2026,1305,Benjamin Rivera,clee@hotmail.com,Mexico,532,Electronics,Headphones,1,948.72,948.72,East
+284,01/20/2024,1991,Marcus Contreras,nancyblack@parks-diaz.info,British Indian Ocean Territory (Chagos Archipelago),584,Beauty,Cream,10,973.18,9731.8,North
+285,12/29/2025,1632,George Carson,michelle07@yahoo.com,El Salvador,515,Sports,Tennis Racket,7,795.4,5567.8,West
+286,12-05-2024,1676,Felicia Bernard,josephrollins@massey-campbell.com,American Samoa,606,Electronics,Phone,4,402.92,1611.68,East
+287,04-11-2025,1456,Christian Wheeler,thomas75@hotmail.com,Czech Republic,578,Clothing,Jeans,6,912.75,5476.5,North
+288,11/21/2025,1876,Wendy King,tina16@dean.com,Pakistan,508,Beauty,Face Wash,4,667.3,2669.2,West
+289,02/17/2025,1947,Adam Davis,brittany06@williams-hudson.biz,Syrian Arab Republic,550,Electronics,Laptop,7,103.59,725.13,West
+290,05-11-2025,1864,Catherine Lewis,gutierrezjeremy@atkinson-wood.com,Congo,568,Sports,Bicycle,6,938.96,5633.76,South
+291,10/19/2023,1024,Daniel Kirby,charlotte51@perez-yates.com,Botswana,504,Electronics,Phone,8,128.33,1026.64,North
+292,09-11-2024,1458,Christopher Crawford,riveralinda@yahoo.com,Pakistan,561,Electronics,Headphones,5,577.88,2889.4,North
+293,05/27/2024,1029,Shannon Brown,calvinmcdonald@yahoo.com,Armenia,623,Beauty,Cream,8,431.71,3453.68,South
+294,07/25/2023,1576,Stacy Phelps,james71@jones-sweeney.com,Sao Tome and Principe,579,Beauty,Lipstick,7,877.29,6141.03,South
+295,12-03-2024,1184,Taylor Elliott,diazjohn@gmail.com,South Georgia and the South Sandwich Islands,559,Furniture,Chair,2,591.71,1183.42,East
+296,02/22/2025,1600,David Miller,lsmith@cole.com,New Caledonia,511,Beauty,Lipstick,4,811.37,3245.48,West
+297,10/28/2023,1308,Kiara Johnston,ydrake@hotmail.com,Jamaica,695,Furniture,Sofa,7,750.52,5253.64,South
+298,01/29/2024,1401,Justin Berger,yhall@hotmail.com,Mauritania,502,Furniture,Chair,9,595.84,5362.56,West
+299,04/20/2024,1093,Dr. Kelly Mitchell,avilajames@hotmail.com,French Southern Territories,689,Electronics,Headphones,4,586.34,2345.36,East
+300,05-03-2024,1924,Elizabeth Smith,saguilar@richardson-sims.net,Norway,617,Furniture,Table,3,900.92,2702.76,West
+301,05/27/2025,1719,Robert Blevins,wilsonbrenda@hall.com,Kuwait,531,Clothing,Jeans,9,438.01,3942.09,East
+302,05/30/2025,1131,Donald Blevins,ojohnson@mack.com,Congo,524,Furniture,Table,7,797.55,5582.85,North
+303,09/13/2023,1960,Teresa Gillespie,samuellopez@moore-dorsey.biz,Falkland Islands (Malvinas),589,Beauty,Lipstick,3,866.04,2598.12,South
+304,10-01-2023,1035,Jonathan Contreras,olivertyler@gmail.com,Isle of Man,689,Electronics,Tablet,6,211.19,1267.14,South
+305,08/23/2025,1211,Christopher Moon MD,hparker@hotmail.com,Qatar,689,Furniture,Desk,5,555.02,2775.1,East
+306,02/27/2026,1129,Grant Brady,nobleamy@howard-baxter.com,Northern Mariana Islands,629,Beauty,Face Wash,5,162.16,810.8,East
+307,03/16/2024,1431,Edward Mccoy,qcarter@yahoo.com,Palestinian Territory,516,Beauty,Face Wash,2,414.77,829.54,East
+308,04-07-2025,1178,Stephen Miller,richardmoore@ruiz.com,Svalbard & Jan Mayen Islands,652,Sports,Cricket Bat,1,556.83,556.83,East
+309,05/25/2024,1327,David Scott,mcculloughkatherine@haynes.com,Cayman Islands,604,Beauty,Perfume,7,717.35,5021.45,North
+310,11/23/2023,1315,David Ramirez,michaelbass@hotmail.com,Latvia,612,Furniture,Chair,10,456.56,4565.6,South
+311,02-04-2024,1616,Gerald Jackson,lewissandra@landry.com,Saint Vincent and the Grenadines,645,Beauty,Perfume,4,422.97,1691.88,North
+312,05/28/2024,1894,Brandon Mccormick,williamgrant@hotmail.com,Tajikistan,505,Furniture,Table,10,208.74,2087.4,North
+313,10/16/2024,1849,Emily Michael,danielrobertson@evans.com,Botswana,610,Clothing,Shoes,4,431.98,1727.92,West
+314,08/20/2025,1221,Ronald Washington,gonzalezerin@gmail.com,Bangladesh,678,Clothing,Shoes,1,813.09,813.09,West
+315,06/25/2025,1199,Virginia Rios,michael91@hotmail.com,Angola,622,Sports,Bicycle,10,651.57,6515.7,West
+316,08/16/2025,1654,William Mcbride,jason80@oconnor-mack.com,Tokelau,566,Furniture,Sofa,3,484.28,1452.84,North
+317,08-06-2024,1294,Rachel Hopkins,crystal61@yahoo.com,Haiti,610,Beauty,Perfume,7,561.13,3927.91,West
+318,06/28/2023,1853,Stanley Garcia,stevenbenjamin@hotmail.com,Ireland,610,Electronics,Laptop,1,995.75,995.75,South
+319,11-08-2024,1273,Thomas Porter,heidisawyer@adams.info,Jersey,689,Sports,Football,2,779.86,1559.72,West
+320,04/16/2026,1472,Tyler Walker,osmith@hotmail.com,Liechtenstein,655,Electronics,Laptop,7,351.54,2460.78,West
+321,02/27/2026,1578,James Valenzuela,snyderjohn@reynolds.net,Seychelles,648,Clothing,T-Shirt,1,586.07,586.07,West
+322,05/27/2023,1904,Seth Kelley,phammond@garza.com,Falkland Islands (Malvinas),518,Furniture,Table,10,237.46,2374.6,West
+323,06/22/2023,1370,Juan Perkins,oliverdavid@nunez-ortiz.com,Tonga,571,Sports,Cricket Bat,4,53.86,215.44,North
+324,08/19/2024,1052,Patrick Petersen PhD,fharris@carter.com,New Zealand,589,Electronics,Tablet,2,750.4,1500.8,East
+325,08/18/2023,1217,Paul Jacobs,catherine95@hotmail.com,Tanzania,644,Electronics,Headphones,4,995.76,3983.04,West
+326,05-12-2023,1393,Elizabeth Cohen,gburns@gmail.com,Brunei Darussalam,530,Beauty,Lipstick,9,693.88,6244.92,South
+327,08/14/2023,1139,Justin Ford,tyleralyssa@hotmail.com,Bangladesh,541,Furniture,Table,2,292.22,584.44,West
+328,11/19/2024,1212,Teresa Williams,cbradford@patton-fowler.biz,Isle of Man,615,Electronics,Tablet,7,272.27,1905.89,East
+329,01/30/2026,1325,Kim Beard,smithrachel@hotmail.com,New Caledonia,605,Furniture,Chair,2,433.18,866.36,South
+330,10/21/2025,1595,Elizabeth Patel,brettnguyen@hotmail.com,Indonesia,554,Furniture,Table,3,297.49,892.47,South
+331,09-08-2024,1706,Jesse Spears,sdickson@gonzalez.biz,Belgium,640,Electronics,Laptop,9,365.84,3292.56,North
+332,01/21/2025,1930,Thomas Padilla,curtislynch@strong.com,Wallis and Futuna,586,Furniture,Chair,10,206.72,2067.2,West
+333,03/29/2025,1110,David Anderson,stephenpowers@hotmail.com,Niger,541,Beauty,Perfume,8,503.95,4031.6,South
+334,05-05-2024,1527,Sheila Velez,ubell@byrd.com,Thailand,529,Beauty,Face Wash,8,380.51,3044.08,West
+335,12/16/2024,1317,Taylor Collins,cervantesjonathan@hotmail.com,Libyan Arab Jamahiriya,663,Sports,Tennis Racket,8,906.35,7250.8,West
+336,06/16/2024,1576,Sarah Pena,richard46@reynolds-bailey.com,Switzerland,531,Sports,Tennis Racket,2,180.92,361.84,West
+337,12-12-2024,1020,Adrian Vang,maria68@yahoo.com,United Arab Emirates,529,Clothing,T-Shirt,2,155.3,310.6,South
+338,10-09-2024,1068,Maria Phillips,kevinross@gmail.com,Nepal,589,Sports,Bicycle,5,859.77,4298.85,West
+339,01/23/2024,1989,Mark Garcia,nclark@hotmail.com,Cameroon,613,Sports,Football,2,930.91,1861.82,South
+340,08-08-2023,1640,Shannon Wells,ogriffith@salazar.com,Comoros,586,Sports,Football,4,684.2,2736.8,East
+341,09/29/2025,1406,Jorge Sanchez,elizabethmullins@hotmail.com,Venezuela,552,Sports,Cricket Bat,1,667.49,667.49,South
+342,09/27/2023,1952,Noah Howard,paulawhite@vincent.info,Hong Kong,659,Furniture,Table,6,431.26,2587.56,South
+343,10/13/2024,1345,James Rivera,angelica40@hotmail.com,British Indian Ocean Territory (Chagos Archipelago),579,Furniture,Table,1,257.38,257.38,South
+344,09/19/2023,1592,Jessica Gomez,matthewjackson@pratt.info,Wallis and Futuna,690,Clothing,Jacket,7,777.51,5442.57,South
+345,11/19/2024,1584,Melissa Raymond,valeriemeyers@hotmail.com,Andorra,658,Furniture,Desk,6,350.05,2100.3,East
+346,05/25/2023,1496,Barbara Weaver,zdougherty@hotmail.com,Oman,568,Sports,Football,1,751.7,751.7,East
+347,03-06-2026,1844,John Gomez,bryanknight@hotmail.com,Sri Lanka,555,Furniture,Chair,6,675.99,4055.94,West
+348,03/30/2024,1640,Michelle Thompson,simpsonshawn@nunez.com,Comoros,543,Beauty,Perfume,1,215.63,215.63,East
+349,09/23/2025,1571,Jeffrey Mcintyre,rachel39@bradley.com,Bosnia and Herzegovina,576,Furniture,Chair,4,88.59,354.36,North
+350,08/13/2024,1384,Eddie Brown,paulrichard@hotmail.com,Kenya,538,Furniture,Chair,5,641.84,3209.2,North
+351,01-01-2024,1937,Sharon Richards,christinamurray@lee.com,Thailand,521,Clothing,T-Shirt,8,377.25,3018,North
+352,06/30/2023,1520,Matthew Delgado,misty79@bradley-hester.info,Azerbaijan,587,Sports,Bicycle,10,881.35,8813.5,West
+353,02-10-2025,1509,Denise Williams,jeffrey70@simon.com,Serbia,505,Clothing,T-Shirt,1,807.89,807.89,North
+354,11-04-2025,1235,Maria Mccarthy,martinezjessica@reid.net,Spain,506,Beauty,Lipstick,1,468.46,468.46,East
+355,08-03-2025,1983,Patrick Rogers,steven12@burke.biz,Aruba,621,Clothing,Jacket,9,51.46,463.14,North
+356,06-06-2024,1053,Hannah Henderson,bryantmary@hotmail.com,Hungary,564,Furniture,Sofa,10,946.78,9467.8,West
+357,11/17/2023,1210,Kimberly Campos,megan69@yahoo.com,Norway,632,Beauty,Lipstick,2,866.46,1732.92,South
+358,05/28/2023,1487,Donald Valentine,jonathanpatton@hawkins.biz,Georgia,643,Clothing,T-Shirt,1,644.25,644.25,North
+359,05/16/2023,1252,Natalie Gray,martinmichele@torres.org,Iraq,576,Beauty,Cream,8,571.34,4570.72,South
+360,07/28/2023,1619,Samantha Love,barnesjames@gmail.com,Guinea-Bissau,610,Beauty,Face Wash,7,704.28,4929.96,South
+361,04-05-2024,1017,Kathleen Tyler,joseph12@yahoo.com,Singapore,692,Furniture,Sofa,9,73.83,664.47,North
+362,09/22/2024,1794,Kristi Wade,vcharles@hotmail.com,Tonga,656,Furniture,Table,1,409.02,409.02,East
+363,08-04-2025,1485,Sonya Harrison,dmorris@holden.org,Thailand,516,Beauty,Perfume,4,549.35,2197.4,South
+364,10/27/2025,1362,Brian Roberts,xabbott@miller.com,Netherlands,587,Clothing,Shoes,5,276.49,1382.45,North
+365,08/14/2024,1830,Daniel Vasquez,edwardsimpson@gill.info,Kiribati,505,Beauty,Cream,1,498.34,498.34,West
+366,06/19/2025,1342,Tammy Watkins,franciscomartinez@hotmail.com,Vanuatu,532,Sports,Cricket Bat,4,953.23,3812.92,East
+367,03/24/2025,1428,Edward Freeman,erica72@mueller.org,Switzerland,532,Sports,Tennis Racket,9,383.74,3453.66,North
+368,05/16/2025,1202,Adam Berry,hudsonjohn@pugh-brown.com,Slovenia,517,Sports,Bicycle,2,105.93,211.86,South
+369,10/13/2023,1927,Justin Manning,alexa61@hotmail.com,Ecuador,508,Electronics,Tablet,4,525.67,2102.68,South
+370,02-11-2026,1735,Andrew Smith,stephaniemiller@yahoo.com,Brazil,501,Furniture,Sofa,8,977.35,7818.8,West
+371,04-11-2025,1016,Michele Williams,aimeepatrick@yahoo.com,Cambodia,614,Beauty,Face Wash,4,53.96,215.84,North
+372,06/25/2025,1986,Angie Perkins,eddie20@walsh.biz,Tonga,548,Sports,Bicycle,2,194.85,389.7,North
+373,10/17/2023,1336,John King,jrogers@gmail.com,Netherlands,594,Beauty,Cream,5,935,4675,North
+374,03/23/2026,1072,Christine Shelton,yruiz@hahn-wallace.com,Kuwait,596,Furniture,Table,7,299.25,2094.75,North
+375,02-09-2026,1312,Veronica Bell,xcross@hotmail.com,Angola,505,Sports,Football,2,515.82,1031.64,South
+376,09/18/2024,1743,Hunter Smith,hortiz@klein-ramirez.biz,Northern Mariana Islands,540,Furniture,Chair,10,543.26,5432.6,South
+377,02/14/2025,1906,Lisa Brock,johnjohnson@green.com,Hong Kong,698,Furniture,Desk,6,976.49,5858.94,East
+378,07/18/2025,1673,Sherry Lopez,fergusonrandall@oneal.com,Mauritania,649,Sports,Tennis Racket,6,556.45,3338.7,West
+379,03/16/2024,1432,Alice Green,pmiller@powell.biz,Argentina,554,Sports,Tennis Racket,8,217.56,1740.48,South
+380,07/14/2023,1906,Alicia Powell,wesleyfranklin@yahoo.com,Japan,660,Sports,Cricket Bat,5,662.24,3311.2,South
+381,04/13/2024,2000,Stephanie Ferguson,cathyryan@thompson-moore.info,Senegal,670,Clothing,Jeans,5,860.75,4303.75,North
+382,02-07-2026,1406,Sherry Walker,stephanie46@hotmail.com,Morocco,691,Electronics,Tablet,2,372.37,744.74,South
+383,09-03-2025,1915,Brenda Burns,castilloandrew@yahoo.com,Saint Vincent and the Grenadines,589,Beauty,Lipstick,10,282.09,2820.9,East
+384,10-02-2023,1194,Elizabeth Wilson,michellecooper@hotmail.com,Micronesia,514,Clothing,Jeans,5,74.59,372.95,East
+385,09/30/2024,1002,Deanna Hill,ymiller@hotmail.com,Macao,647,Electronics,Laptop,10,745.38,7453.8,West
+386,03/15/2025,1839,Victoria Scott,lisa31@gmail.com,Guinea-Bissau,512,Beauty,Face Wash,4,303.47,1213.88,South
+387,11/24/2025,1124,Karen Morton,weissnicholas@michael.com,Azerbaijan,544,Clothing,Shoes,4,685.34,2741.36,South
+388,06/18/2023,1666,Seth Mcguire,pjennings@lambert.com,Yemen,682,Beauty,Face Wash,1,129.58,129.58,North
+389,07/15/2025,1022,Richard Love,beasleyangela@ayers.org,Peru,533,Furniture,Chair,9,818.62,7367.58,West
+390,09/16/2024,1246,Scott Gray,christinawilliams@hotmail.com,Slovenia,523,Furniture,Sofa,10,764.1,7641,West
+391,03/24/2026,1834,Eric Thomas,wbrown@obrien.biz,Cocos (Keeling) Islands,598,Electronics,Tablet,6,657.61,3945.66,West
+392,11/18/2024,1073,Jodi Vargas,goodmandeborah@gmail.com,Aruba,619,Clothing,T-Shirt,4,974.31,3897.24,North
+393,02/17/2026,1519,Raymond Mathews,guzmanedward@dean.com,Saint Vincent and the Grenadines,670,Electronics,Phone,8,241.84,1934.72,South
+394,10/28/2023,1748,Rebecca Vincent,jared83@brown.com,Venezuela,585,Beauty,Lipstick,8,951.5,7612,West
+395,04/22/2025,1654,Brandon Reilly,stephaniewright@gmail.com,Gibraltar,558,Beauty,Lipstick,7,869.48,6086.36,South
+396,01/26/2024,1203,Mary Jennings,shill@lewis-pratt.net,Liechtenstein,635,Electronics,Phone,3,583.53,1750.59,North
+397,07-11-2024,1847,Heather Peterson,kcooper@mitchell-bruce.com,France,623,Beauty,Perfume,3,844.48,2533.44,West
+398,07-03-2023,1434,Michael Perry,rhendricks@hotmail.com,United States Minor Outlying Islands,501,Furniture,Chair,2,882.72,1765.44,East
+399,04/23/2024,1942,Tracey Pugh,tinarobinson@hicks.net,Norway,500,Clothing,Jacket,5,139.01,695.05,North
+400,11/23/2024,1007,Terri Henry,vgallagher@hotmail.com,Switzerland,511,Electronics,Laptop,8,59.02,472.16,North
+401,07-08-2023,1178,Alyssa Brown,wwhite@gmail.com,Gabon,570,Clothing,T-Shirt,10,798,7980,North
+402,08-03-2024,1414,Miss Brittany Lee,lesliefoster@ortiz.net,Turkmenistan,662,Beauty,Perfume,8,824.05,6592.4,East
+403,10/31/2025,1332,John Smith,aaronlewis@mathews.biz,Thailand,514,Sports,Tennis Racket,10,764.18,7641.8,East
+404,05/18/2025,1873,Stephen Morgan,vhobbs@yahoo.com,Philippines,608,Electronics,Laptop,5,698.01,3490.05,South
+405,12-09-2025,1712,Francisco West,xmiller@hotmail.com,Dominica,689,Clothing,Shoes,4,891.67,3566.68,East
+406,03-05-2026,1326,Summer Gonzales,crystalwillis@gomez-benton.com,Cote d'Ivoire,615,Sports,Football,10,182.23,1822.3,West
+407,02-08-2026,1004,Luis Davis,turnerdiana@yahoo.com,Isle of Man,615,Clothing,Shoes,8,885.24,7081.92,West
+408,01/29/2024,1593,Megan Strickland,rebecca79@yahoo.com,Suriname,649,Sports,Tennis Racket,10,360.27,3602.7,North
+409,11/24/2024,1361,Thomas Wilson,fnguyen@murphy-santos.com,Ethiopia,646,Sports,Cricket Bat,3,986.63,2959.89,North
+410,07/19/2024,1221,Ryan Foster,vwalker@whitaker.com,Belize,595,Sports,Cricket Bat,3,269.72,809.16,East
+411,07/19/2025,1597,Julie Graham,blewis@gmail.com,Norfolk Island,576,Sports,Bicycle,4,943.96,3775.84,South
+412,12/25/2023,1120,Savannah Meyer,ihall@dixon-rodriguez.com,New Caledonia,554,Electronics,Laptop,8,137.3,1098.4,South
+413,05-10-2024,1389,April Adams,gonzalezrichard@lynn-taylor.com,Congo,621,Clothing,Jeans,3,245.3,735.9,North
+414,07/13/2025,1974,Russell Kennedy,ana17@johnson.net,Denmark,642,Furniture,Sofa,7,476.77,3337.39,North
+415,01/15/2026,1786,Debra Williams,sanchezmegan@gmail.com,Tunisia,516,Furniture,Sofa,9,853.87,7684.83,North
+416,10-09-2024,1263,Travis Jimenez,mercerjohn@gmail.com,Timor-Leste,570,Beauty,Cream,3,630.69,1892.07,East
+417,07/15/2024,1515,Stephanie Martin,bryanstephen@hall.biz,Turkmenistan,681,Clothing,Jeans,2,111.99,223.98,West
+418,02/15/2024,1484,Jennifer Solis,shelby62@hotmail.com,Heard Island and McDonald Islands,653,Beauty,Cream,6,873.6,5241.6,East
+419,01-06-2025,1632,Curtis Taylor,montoyalaura@gamble-marsh.biz,Seychelles,691,Beauty,Lipstick,1,681.96,681.96,West
+420,03-07-2024,1252,Daryl Turner,tarakennedy@brooks-perry.com,Korea,551,Electronics,Phone,6,504.99,3029.94,North
+421,11/16/2023,1322,Evelyn Reyes,amberbrown@hotmail.com,Georgia,620,Sports,Cricket Bat,9,113.29,1019.61,West
+422,01/16/2026,1539,Lisa Price,mcdonaldkevin@hotmail.com,Grenada,696,Clothing,T-Shirt,7,957.38,6701.66,North
+423,01/16/2024,1435,Heidi King,emilysimon@randolph.com,Tokelau,665,Furniture,Sofa,9,611.29,5501.61,South
+424,10/23/2025,1078,Robin Grant,ronaldking@blankenship.biz,Portugal,672,Furniture,Desk,3,829.7,2489.1,East
+425,11/19/2023,1386,Kathryn Parker,susanrose@yahoo.com,New Zealand,502,Electronics,Laptop,7,943.34,6603.38,West
+426,06-08-2023,1447,Jo Gamble,dhicks@hotmail.com,Mayotte,688,Clothing,Jeans,7,77.95,545.65,South
+427,06/21/2024,1855,Robert Bennett,adamsmegan@gmail.com,Malaysia,515,Electronics,Phone,9,852.35,7671.15,North
+428,06-06-2025,1646,Donna Lowe,emitchell@alvarado.com,Denmark,676,Beauty,Cream,3,241.48,724.44,East
+429,03/16/2024,1234,Colleen Brown,david48@hotmail.com,Samoa,623,Clothing,Jacket,6,830.72,4984.32,North
+430,08/25/2024,1956,Victor Newton,bshaffer@gmail.com,Svalbard & Jan Mayen Islands,675,Beauty,Perfume,6,478.52,2871.12,West
+431,09/24/2023,1689,Todd Williams,xmorrison@adams-love.org,Germany,527,Electronics,Laptop,8,945.73,7565.84,East
+432,08/28/2025,1022,Sherry Gill,heather91@gomez-kennedy.net,Macedonia,543,Electronics,Tablet,6,434.4,2606.4,North
+433,09/13/2025,1688,Travis Erickson,sandovalwayne@yahoo.com,Iceland,586,Furniture,Desk,10,941.8,9418,West
+434,03-04-2025,1895,Stacy Whitehead,moorekyle@yahoo.com,Mayotte,700,Beauty,Cream,9,63.34,570.06,West
+435,08/30/2025,1561,Jordan Martinez,ygonzales@yahoo.com,Portugal,586,Electronics,Phone,3,420.19,1260.57,South
+436,01-12-2025,1849,Gina Keith,brookstommy@mendez.com,Reunion,525,Beauty,Lipstick,7,217.46,1522.22,North
+437,02/17/2024,1886,Kevin Jackson,hnunez@zimmerman.com,Burundi,576,Sports,Football,8,708.17,5665.36,East
+438,10-04-2023,1475,Joshua Stein,shannon96@yahoo.com,Iran,551,Sports,Bicycle,9,322.43,2901.87,East
+439,09/29/2025,1328,Mary Gilbert,roberthernandez@mcgee.com,Guatemala,599,Beauty,Cream,6,397.26,2383.56,West
+440,04/20/2024,1545,Andrew Reed,annetteweiss@gmail.com,Germany,691,Electronics,Tablet,7,253,1771,West
+441,03/22/2026,1175,Alexander Rice,darrengardner@hotmail.com,Cameroon,577,Electronics,Phone,3,879.74,2639.22,West
+442,05/16/2024,1361,Julie Anderson,wvincent@yahoo.com,Netherlands Antilles,695,Sports,Cricket Bat,1,969.96,969.96,East
+443,11/29/2024,1890,John Lopez,stephen65@yahoo.com,Timor-Leste,699,Furniture,Chair,2,462.9,925.8,East
+444,11/14/2023,1993,Allison Reeves,craigwang@robinson.com,Albania,526,Electronics,Headphones,5,814.83,4074.15,South
+445,04/21/2025,1427,Samantha Harvey,brenda56@yahoo.com,France,609,Clothing,T-Shirt,5,305.99,1529.95,South
+446,01/16/2025,1561,Richard Ball,ksmith@pierce.net,Guinea,642,Furniture,Desk,10,723.28,7232.8,East
+447,03/22/2024,1071,Shannon Nichols,elizabethscott@hotmail.com,Bahamas,696,Electronics,Phone,6,717.96,4307.76,North
+448,11/16/2025,1694,Manuel Saunders,mpotter@yahoo.com,Montserrat,506,Clothing,Jacket,8,550.51,4404.08,West
+449,02-12-2025,1678,Rebecca Chang,qcunningham@yahoo.com,Macao,670,Beauty,Face Wash,5,545.33,2726.65,East
+450,09-12-2023,1861,Amanda Daniel,brownmitchell@hotmail.com,Malaysia,578,Clothing,Jeans,6,484.14,2904.84,South
+451,05-05-2025,1024,Mr. Christopher Kelly,erikrobinson@hanson.com,Tanzania,523,Beauty,Perfume,5,926.19,4630.95,North
+452,10/15/2024,1613,Jeremiah Ritter,urodriguez@hotmail.com,Brunei Darussalam,615,Clothing,Jacket,9,682.35,6141.15,West
+453,03/24/2025,1328,Ralph Scott,andersonjohn@cole-elliott.com,Turks and Caicos Islands,676,Sports,Tennis Racket,4,401.55,1606.2,South
+454,07/30/2025,1127,Wendy Brown,daniel24@carlson-becker.com,Denmark,641,Furniture,Sofa,7,538.73,3771.11,East
+455,10/14/2025,1201,Nicholas Mack,ryan55@zimmerman.com,Zimbabwe,640,Beauty,Lipstick,7,542.84,3799.88,South
+456,04-04-2025,1125,Katie Young,michael73@shaw.com,Pakistan,551,Clothing,Shoes,4,629.4,2517.6,East
+457,09-11-2024,1541,Robert Jackson,amandamay@mendoza.net,Turkmenistan,667,Furniture,Chair,3,504.9,1514.7,East
+458,04/15/2024,1699,Justin Vega,tammyflores@hotmail.com,Azerbaijan,625,Electronics,Laptop,2,787.84,1575.68,South
+459,01-06-2024,1067,William Johnson,jenniferdavis@webb.com,Venezuela,661,Furniture,Sofa,4,833.2,3332.8,West
+460,05-03-2025,1739,Andrew Parker,jennifercantu@johnson.com,Tuvalu,577,Beauty,Face Wash,5,135.89,679.45,West
+461,10/27/2025,1869,Eric Miranda,daniellebrown@mejia.net,China,609,Furniture,Sofa,1,338.64,338.64,South
+462,10-06-2023,1312,Tony Little,erica57@holmes.net,Eritrea,677,Electronics,Headphones,8,298.06,2384.48,East
+463,02-12-2024,1514,Craig Jarvis,proberts@cooper-russo.com,Holy See (Vatican City State),578,Electronics,Phone,3,632.09,1896.27,West
+464,01/17/2024,1664,Brenda Mitchell,penningtonjennifer@yahoo.com,Myanmar,612,Sports,Football,10,303.34,3033.4,North
+465,08-09-2025,1520,Heather Moore,martinezmary@gmail.com,Fiji,588,Electronics,Laptop,10,757.45,7574.5,North
+466,07/26/2023,1720,Anthony Bailey,emitchell@yahoo.com,Greece,651,Sports,Cricket Bat,4,980.29,3921.16,North
+467,08/21/2024,1392,Billy Mejia,kyleharris@gmail.com,Cuba,577,Clothing,T-Shirt,6,373.59,2241.54,West
+468,07/18/2025,1619,Brenda Freeman,taylorregina@gmail.com,Philippines,690,Clothing,Shoes,7,660.93,4626.51,South
+469,09/15/2024,1463,Gary Tapia,williambond@martin.com,Afghanistan,573,Clothing,Jacket,6,355.26,2131.56,South
+470,04-02-2026,1257,Amanda Cooper,davisangela@vega.biz,Saint Lucia,540,Clothing,Jeans,10,644.57,6445.7,South
+471,05-10-2023,1376,Henry Brown,william94@burns-curtis.com,Nigeria,626,Furniture,Sofa,5,952.16,4760.8,West
+472,10-07-2024,1589,Ray Brown,nathan24@yahoo.com,Jersey,525,Sports,Cricket Bat,3,816.52,2449.56,South
+473,12/26/2024,1012,Julia Brown,jacobevans@lopez.com,Equatorial Guinea,649,Furniture,Sofa,3,415.79,1247.37,West
+474,06/28/2023,1573,Jennifer Jimenez,hardintanya@gmail.com,Reunion,569,Electronics,Headphones,1,176.26,176.26,East
+475,05/24/2024,1178,Victoria Moore,wilkinsjenna@hotmail.com,Germany,549,Electronics,Tablet,5,444.42,2222.1,West
+476,11-07-2024,1348,James Hill,awebster@gmail.com,Taiwan,681,Beauty,Perfume,9,850.45,7654.05,North
+477,11-10-2023,1150,Benjamin Shaffer,jordansantos@smith-leblanc.com,India,611,Furniture,Sofa,10,936.7,9367,West
+478,03/27/2025,1622,John Edwards,steven75@carter-robinson.com,Tonga,677,Furniture,Desk,3,397.55,1192.65,South
+479,09-02-2025,1749,Logan Burke,lamberteric@lawson-lang.net,Saint Helena,695,Sports,Tennis Racket,8,572.06,4576.48,East
+480,05-10-2023,1480,Whitney Barnett,fjohnson@hotmail.com,Northern Mariana Islands,697,Clothing,Jeans,7,384.5,2691.5,West
+481,09/22/2023,1049,Tracy Hunt,hernandezdawn@yahoo.com,Sudan,523,Sports,Tennis Racket,1,263.11,263.11,South
+482,09/24/2025,1068,Tony Ortiz,gutierrezangela@scott.com,United Kingdom,613,Sports,Tennis Racket,4,488.29,1953.16,North
+483,01-01-2025,1018,Chad Johnson,jacqueline95@stevens.net,Burundi,563,Electronics,Phone,4,100.83,403.32,West
+484,01-07-2024,1923,Nancy Jackson,george95@roberson.info,Serbia,644,Clothing,Jacket,9,86.83,781.47,South
+485,12/19/2025,1183,Timothy Johnson,andrearoberts@estes.net,Kazakhstan,551,Sports,Football,8,120.1,960.8,North
+486,04-01-2025,1037,Patricia White,csoto@hotmail.com,United States Virgin Islands,546,Furniture,Chair,8,606.46,4851.68,South
+487,07-08-2023,1280,Jack Odonnell,john99@ewing.com,Burundi,668,Beauty,Lipstick,7,807.23,5650.61,West
+488,03-08-2025,1284,Troy Decker,banksstephanie@yahoo.com,Saint Vincent and the Grenadines,620,Electronics,Tablet,2,859.55,1719.1,West
+489,05/29/2023,1395,Jared Haynes,daniel62@daniels.com,New Caledonia,568,Furniture,Sofa,4,263.58,1054.32,North
+490,04/25/2026,1967,Kelly Perez,amanda28@burton.info,Macedonia,548,Furniture,Chair,8,597.36,4778.88,South
+491,03/26/2026,1311,Samantha James,whitneyashley@gmail.com,Isle of Man,697,Sports,Football,4,87.98,351.92,North
+492,05/19/2024,1901,Kayla Roth,scotttyler@gmail.com,Namibia,667,Electronics,Tablet,4,511.03,2044.12,East
+493,04-09-2026,1145,Kenneth Hart,megan78@rodriguez-rogers.com,Swaziland,593,Clothing,T-Shirt,6,381.67,2290.02,East
+494,08-02-2025,1019,Joseph Smith,laurengarcia@hotmail.com,Cayman Islands,659,Furniture,Table,3,589.7,1769.1,East
+495,03-07-2026,1514,Adam Osborne,gmartinez@jimenez.net,Falkland Islands (Malvinas),660,Furniture,Table,2,458.86,917.72,North
+496,06/27/2023,1441,Audrey George,jamescox@yahoo.com,Guyana,528,Furniture,Chair,6,830.71,4984.26,East
+497,06/27/2024,1020,Kelly Todd,davidgarcia@gray.info,Mexico,534,Clothing,Shoes,7,664.2,4649.4,East
+498,03/26/2025,1107,Jennifer Manning,jamie48@bradley-moran.com,Dominica,681,Sports,Bicycle,2,563.62,1127.24,North
+499,11-07-2024,1090,Jacob Dunn,xmiller@porter.com,Georgia,649,Electronics,Laptop,4,785.71,3142.84,West
+500,06/23/2025,1793,Judith Fischer,onicholson@butler.com,Norway,655,Furniture,Sofa,7,708.34,4958.38,North
+501,09/18/2025,1938,James Carter,jillrodriguez@gmail.com,Barbados,684,Beauty,Face Wash,2,250.58,501.16,South
+502,10/15/2025,1203,Thomas Jordan,gary31@sanchez-combs.com,Faroe Islands,692,Beauty,Lipstick,5,613.12,3065.6,East
+503,07-09-2025,1391,Tina Carr,jenniferorr@yahoo.com,Cyprus,644,Furniture,Chair,2,792.31,1584.62,West
+504,09/26/2023,1331,Hannah Henry,tracy68@yahoo.com,Niger,615,Furniture,Table,10,155.6,1556,South
+505,11-08-2023,1393,Jennifer Chang,kimberlyhale@yahoo.com,Estonia,606,Beauty,Face Wash,7,119.17,834.19,West
+506,05/29/2024,1461,Kathryn Schmidt,seanmiller@hotmail.com,China,621,Electronics,Laptop,3,154.24,462.72,North
+507,05-10-2025,1095,David Henderson,sextondawn@nelson.com,Tajikistan,642,Sports,Football,2,256.54,513.08,West
+508,05-08-2024,1750,Lindsay Miller PhD,willisrebecca@gmail.com,Qatar,681,Furniture,Table,6,892.03,5352.18,West
+509,10/14/2024,1653,Melissa Ball,ashley26@gmail.com,Malaysia,533,Clothing,Shoes,6,661.2,3967.2,East
+510,04/29/2026,1601,Johnny Taylor,jason07@gray.com,Croatia,504,Furniture,Sofa,8,109.8,878.4,East
+511,09-10-2024,1995,Charles Woods,tarashelton@koch-barnett.com,Pitcairn Islands,531,Furniture,Sofa,10,66.91,669.1,East
+512,03/17/2025,1369,Kimberly Dudley,heatherbauer@allen-walker.biz,Colombia,643,Electronics,Headphones,6,425.22,2551.32,South
+513,08-05-2025,1923,Penny Young,ellisheather@ross.org,Bahrain,519,Sports,Football,1,182.84,182.84,North
+514,07/20/2023,1674,Megan Maddox,psingh@walker-johnson.net,Anguilla,673,Electronics,Laptop,6,275.74,1654.44,North
+515,07-01-2024,1558,Brian Vaughan,robertarnold@hotmail.com,Switzerland,605,Clothing,T-Shirt,5,167.21,836.05,West
+516,08-08-2024,1065,Felicia Murillo,erica01@hall-clark.biz,Gibraltar,602,Clothing,Shoes,5,363.74,1818.7,South
+517,09/21/2025,1016,Larry Blackwell,matthewwolf@mayer.com,Martinique,664,Electronics,Tablet,2,945.92,1891.84,East
+518,03-10-2026,1164,Linda Jackson,reyesluke@romero-lynch.biz,Isle of Man,586,Beauty,Face Wash,10,364.4,3644,West
+519,08-11-2024,1877,David Sparks,randerson@gmail.com,Comoros,679,Electronics,Phone,2,371.7,743.4,West
+520,10-09-2025,1825,Keith Reynolds,kmckenzie@young.biz,Cape Verde,653,Electronics,Laptop,3,763.64,2290.92,West
+521,08/22/2023,1555,Angela Atkins,baileyjonathan@yahoo.com,Brazil,558,Clothing,Jeans,10,691.88,6918.8,East
+522,02-02-2025,1664,Jessica Dickerson,jimenezsara@gmail.com,Nigeria,586,Furniture,Table,3,937.13,2811.39,East
+523,07-02-2024,1924,Tristan Edwards,johnsonnathan@hotmail.com,Cayman Islands,650,Sports,Tennis Racket,10,986.9,9869,North
+524,03-04-2026,1123,Christopher Estrada,anna96@hotmail.com,Netherlands Antilles,697,Clothing,Jacket,10,458.6,4586,South
+525,11-03-2024,1027,Jennifer Moran DDS,melissa68@shields-obrien.org,Wallis and Futuna,614,Beauty,Perfume,8,356.82,2854.56,South
+526,01/22/2026,1378,Jaime Boone,scastro@knight-smith.com,Lesotho,665,Electronics,Tablet,6,783.7,4702.2,South
+527,03/28/2024,1653,Melissa Holt,nancy05@nelson.com,Malta,610,Electronics,Phone,10,362.6,3626,North
+528,12/29/2023,1172,Natalie Ross,nicole70@perez-daniels.net,Cuba,697,Beauty,Lipstick,6,101.96,611.76,East
+529,11-06-2023,1476,William Williams,robinperkins@gmail.com,San Marino,610,Clothing,T-Shirt,2,865.62,1731.24,East
+530,03/29/2025,2000,James Sutton,christina11@yahoo.com,Djibouti,646,Sports,Bicycle,8,440.98,3527.84,South
+531,03/31/2024,1784,Matthew Hoffman,timothycaldwell@hotmail.com,Western Sahara,627,Clothing,Jacket,5,117.47,587.35,West
+532,12-08-2023,1170,Ryan Cook,timothy92@jones.org,Switzerland,642,Sports,Tennis Racket,2,465.33,930.66,West
+533,05/23/2024,1013,Michael Bennett,llee@roach.com,Liechtenstein,534,Sports,Tennis Racket,3,154.17,462.51,West
+534,03/28/2026,1666,Charles Dunlap,huntnicole@miller.info,Norfolk Island,673,Electronics,Phone,1,600.38,600.38,West
+535,03/17/2026,1953,Jimmy Fisher,jonesscott@jacobson.info,Gambia,547,Furniture,Desk,6,840.97,5045.82,North
+536,07/20/2025,1018,Jeffery Sullivan,zparker@gomez.com,Turkey,598,Beauty,Lipstick,5,671.29,3356.45,South
+537,09/17/2024,1693,Nancy Vazquez,johnschmitt@fleming-perry.com,British Virgin Islands,622,Beauty,Face Wash,8,519.2,4153.6,South
+538,11/27/2023,1134,Ryan Lambert,ldixon@hayes.com,Tokelau,599,Furniture,Sofa,7,320.75,2245.25,South
+539,10/29/2023,1187,Jamie Brown,vdavis@yahoo.com,Namibia,514,Sports,Cricket Bat,7,658.17,4607.19,West
+540,03/26/2026,1068,Gregory Holmes,omolina@haley.com,Dominica,529,Beauty,Perfume,5,428.8,2144,East
+541,11/16/2024,1345,James Miller,ojohnston@robinson.info,Zambia,518,Clothing,Jeans,3,68.11,204.33,West
+542,07/16/2023,1226,Charles Ross,douglas65@smith-garrett.com,Iran,564,Electronics,Tablet,1,796.85,796.85,West
+543,05-09-2025,1393,Kyle Rodriguez,tracydavid@gmail.com,Venezuela,569,Beauty,Perfume,8,238.66,1909.28,West
+544,04/16/2026,1211,Shaun Pugh,obriendeanna@jefferson-solis.net,Azerbaijan,687,Sports,Bicycle,7,291.24,2038.68,North
+545,07-07-2025,1254,Kyle Campbell,jschneider@gmail.com,Madagascar,668,Beauty,Perfume,6,392.4,2354.4,North
+546,05/30/2024,1143,Michelle Tucker,zward@hotmail.com,Trinidad and Tobago,622,Beauty,Face Wash,2,228.46,456.92,North
+547,04/14/2025,1237,Laura Harrison,erikthompson@elliott.net,Czech Republic,636,Clothing,T-Shirt,6,113.69,682.14,South
+548,02-01-2026,1559,Joshua Martinez,mcmillanjose@yahoo.com,New Caledonia,652,Furniture,Desk,8,157.08,1256.64,West
+549,12/16/2025,1150,Tony Thomas,blackmonica@hotmail.com,Falkland Islands (Malvinas),633,Furniture,Sofa,10,752.07,7520.7,North
+550,08-12-2023,1580,Jessica Miller,patriciabonilla@smith.info,Hungary,520,Furniture,Sofa,1,263.29,263.29,South
+551,12/13/2023,1153,Christine Brown,myersmeghan@stokes-chavez.biz,Isle of Man,542,Clothing,T-Shirt,2,988.72,1977.44,North
+552,03/22/2025,1677,Joseph Carter Jr.,dylan36@hays-gonzalez.net,Cyprus,629,Sports,Tennis Racket,10,392.35,3923.5,North
+553,05-10-2025,1631,Denise White,curtis16@gmail.com,Eritrea,575,Clothing,Jacket,5,929.42,4647.1,South
+554,01-01-2026,1436,Jessica Brooks,heathercastro@yahoo.com,Singapore,659,Electronics,Headphones,7,966.83,6767.81,East
+555,12-04-2024,1877,Morgan Mitchell,oproctor@hotmail.com,Guinea,533,Clothing,Jeans,6,191.08,1146.48,North
+556,10-12-2024,1356,Zachary Gibson,brent05@hotmail.com,Belgium,652,Clothing,T-Shirt,7,626.4,4384.8,West
+557,06/19/2023,1694,Vincent Campbell,sjackson@gmail.com,Kyrgyz Republic,612,Electronics,Tablet,3,373.29,1119.87,South
+558,05/16/2023,1766,Ashley Murray,marshallanthony@west.com,Argentina,576,Furniture,Sofa,10,74.12,741.2,East
+559,01/28/2026,1444,Elizabeth Lane,josephcohen@yahoo.com,South Georgia and the South Sandwich Islands,591,Beauty,Lipstick,6,600.12,3600.72,West
+560,02-10-2026,1348,Christopher Carr,pmonroe@gmail.com,Saint Martin,600,Sports,Cricket Bat,3,723.27,2169.81,South
+561,04/20/2025,1657,Becky Ramos,vlane@lam.com,Botswana,662,Electronics,Tablet,10,197.99,1979.9,South
+562,09-02-2024,1790,Jason Reed,william11@lee.com,Guernsey,634,Sports,Cricket Bat,6,358.88,2153.28,West
+563,04-02-2024,1948,Joshua Perkins,fwalters@eaton-roberts.com,San Marino,555,Electronics,Phone,5,593.63,2968.15,West
+564,07-03-2024,1720,Deborah Kaufman,amy45@gallagher.com,India,525,Beauty,Perfume,8,890.96,7127.68,West
+565,08-02-2025,1297,Jeremy Thomas,navarroanthony@hotmail.com,Niger,633,Electronics,Headphones,9,132.32,1190.88,North
+566,04/16/2025,1672,Cory Daniel,tim62@ortega.com,Macedonia,633,Electronics,Headphones,9,624.88,5623.92,South
+567,05-03-2026,1950,Raymond Martin,shellybarnes@gmail.com,Portugal,584,Furniture,Desk,9,443.26,3989.34,West
+568,10/31/2023,1991,Matthew Gray,aperez@roberts.biz,Hungary,652,Sports,Bicycle,1,802.95,802.95,West
+569,07/20/2024,1776,Sandra Payne,erose@ortiz.net,American Samoa,569,Electronics,Tablet,3,155.69,467.07,South
+570,09-07-2023,1877,Julie Johnston,colton56@hampton.biz,Tonga,584,Clothing,Jacket,3,358.92,1076.76,East
+571,01-02-2026,1861,Debra Maynard,pamela52@moore.net,Iceland,622,Electronics,Headphones,3,690.43,2071.29,South
+572,03-08-2024,1975,Patrick Ruiz,ppalmer@schwartz.info,Pakistan,681,Electronics,Tablet,10,189.85,1898.5,South
+573,09/17/2025,1450,Sarah Curry,jessica64@hotmail.com,Lebanon,583,Electronics,Phone,3,321.95,965.85,North
+574,05/21/2024,1189,Yolanda Clark,sgordon@lambert-patrick.com,Algeria,539,Clothing,Shoes,6,672.07,4032.42,South
+575,03/31/2025,1789,John Cooley,davisseth@hotmail.com,Azerbaijan,513,Furniture,Table,1,901.92,901.92,South
+576,01/30/2024,1375,Tamara Singh,moracindy@yahoo.com,Botswana,639,Electronics,Laptop,9,469.08,4221.72,East
+577,11/16/2025,1824,Alex Jimenez,quinnkathleen@ali.org,Latvia,663,Sports,Tennis Racket,5,689.67,3448.35,South
+578,09/16/2024,1561,Richard Wu,carldavis@gmail.com,Israel,682,Sports,Tennis Racket,2,385.84,771.68,North
+579,06-05-2025,1542,John Shaw,david87@gmail.com,Comoros,520,Furniture,Table,9,941.03,8469.27,South
+580,09/19/2024,1593,Kimberly Rogers,garciaeric@wong-kirk.net,Sri Lanka,689,Sports,Cricket Bat,5,774.87,3874.35,East
+581,11/30/2023,1796,Kenneth Sexton,montgomeryzachary@gmail.com,Serbia,617,Beauty,Face Wash,6,925.71,5554.26,East
+582,04-04-2024,1860,Todd White,rachelhatfield@yahoo.com,Greenland,551,Sports,Football,5,56.23,281.15,North
+583,12/31/2024,1664,Aimee Johnson,josephwright@wade.org,Norway,544,Sports,Bicycle,10,513.1,5131,West
+584,09/29/2025,1100,Latoya Lee,ppeters@larson.com,Maldives,658,Furniture,Sofa,4,504.82,2019.28,North
+585,05/17/2025,1186,Megan Williams,rivasdaniel@hotmail.com,Isle of Man,649,Beauty,Face Wash,7,956.06,6692.42,North
+586,01/17/2025,1069,Becky Mullen,henrybridget@hill.org,San Marino,631,Furniture,Desk,8,615.38,4923.04,South
+587,01-04-2026,1626,Jennifer Malone,cynthia33@carpenter.biz,Oman,614,Beauty,Perfume,9,258.4,2325.6,West
+588,12/25/2023,1845,Kim Williams,ncarter@hotmail.com,Aruba,520,Clothing,T-Shirt,3,761.78,2285.34,North
+589,09-12-2024,1496,Elizabeth Leon,kent62@white.net,El Salvador,666,Sports,Tennis Racket,10,516.51,5165.1,South
+590,02/23/2026,1972,Tina Frost,eowens@smith-fields.com,Angola,537,Furniture,Sofa,1,599.7,599.7,South
+591,09/20/2024,1071,Brittney Peters,ucooke@gmail.com,Turks and Caicos Islands,607,Furniture,Table,10,693.67,6936.7,South
+592,01-11-2025,1549,Heather Crawford,adrianmiller@torres-kirby.biz,Sri Lanka,530,Furniture,Chair,8,246.32,1970.56,East
+593,12-05-2023,1496,Anthony Powell,sdouglas@obrien.net,Thailand,595,Sports,Cricket Bat,7,785.02,5495.14,South
+594,06/30/2025,1978,Stephanie Taylor,xmartinez@yahoo.com,Jamaica,614,Sports,Cricket Bat,10,251.17,2511.7,West
+595,09/13/2024,1560,Karen Barker,katherine39@willis-hicks.com,Belarus,597,Sports,Football,5,141.14,705.7,North
+596,09/16/2024,1988,Dakota Beck,sarmstrong@gmail.com,Guam,619,Electronics,Laptop,5,666.66,3333.3,East
+597,02/22/2024,1983,Sarah Valencia,jordanpamela@patel.org,Nauru,522,Sports,Football,5,606.68,3033.4,West
+598,12/26/2023,1544,Mindy Smith,murrayvernon@robbins.biz,Ukraine,558,Sports,Cricket Bat,7,773.62,5415.34,East
+599,12-03-2025,1918,Sarah Fischer,brownsteven@yahoo.com,Armenia,532,Furniture,Desk,5,461.8,2309,South
+600,01-11-2024,1568,Deborah Gonzalez,priley@yahoo.com,Singapore,510,Sports,Bicycle,2,884.23,1768.46,North
+601,01/22/2024,1206,Roger Arias,walshlinda@pena.net,Andorra,522,Furniture,Desk,6,655.98,3935.88,South
+602,05-03-2026,1378,Dustin Hall,nicole36@gmail.com,Saint Helena,517,Beauty,Face Wash,7,258.03,1806.21,East
+603,01/29/2026,1180,Warren Ellis,westmatthew@ball.com,Ukraine,528,Electronics,Headphones,5,197.56,987.8,West
+604,08-02-2025,1966,Juan James,chaneydestiny@henry.biz,Lebanon,545,Beauty,Perfume,4,488.41,1953.64,West
+605,07-03-2025,1738,Ellen Boyd,dylanharris@king.biz,Kyrgyz Republic,526,Electronics,Headphones,10,750.41,7504.1,North
+606,03/17/2026,1081,William Dunn,psmith@harris.biz,Tuvalu,586,Furniture,Table,9,365.22,3286.98,East
+607,04/28/2026,1631,Patricia Evans,frobinson@beck-buchanan.com,Germany,534,Electronics,Laptop,6,126,756,West
+608,06/15/2024,1837,Lori Hudson,ymckenzie@yahoo.com,Mali,621,Clothing,Jeans,4,278.9,1115.6,North
+609,02/27/2025,1656,Sarah Davis,ngarcia@hernandez.net,Micronesia,693,Electronics,Laptop,5,784.76,3923.8,West
+610,01-11-2026,1457,Ronald Booker,jonathan21@martinez.com,Chile,534,Beauty,Face Wash,8,741.64,5933.12,South
+611,03-09-2025,1037,Matthew Shelton,anthonynichols@rogers-lang.biz,Western Sahara,562,Electronics,Headphones,7,198.45,1389.15,East
+612,11/13/2023,1016,Tiffany Johnson,qguerra@gmail.com,Brazil,593,Sports,Football,3,341.09,1023.27,East
+613,08/26/2024,1027,Bryan Price,kevin94@yahoo.com,Turks and Caicos Islands,557,Electronics,Phone,2,306.88,613.76,East
+614,07/27/2023,1748,Monica Crawford,tara61@coffey-murphy.com,Nicaragua,518,Furniture,Table,2,837.1,1674.2,North
+615,02/16/2024,1185,Lauren Webb MD,kimberlycox@gmail.com,Guam,581,Sports,Cricket Bat,6,259.87,1559.22,South
+616,08/19/2025,1710,Vanessa Hester,zwalker@yahoo.com,Peru,696,Beauty,Lipstick,3,741.27,2223.81,West
+617,05/24/2025,1724,Claudia Rhodes,davidcruz@guerrero.com,Cayman Islands,551,Sports,Football,1,189.17,189.17,East
+618,09/16/2023,1958,Robin Hernandez,taylordaniel@gmail.com,Zambia,650,Sports,Football,9,614.21,5527.89,North
+619,01/17/2024,1315,Jason Robinson,kimamy@hotmail.com,Guyana,632,Beauty,Face Wash,4,621.96,2487.84,East
+620,05/28/2025,1779,Stephanie Ellis,daviswilliam@hotmail.com,Canada,535,Clothing,Jacket,3,74.85,224.55,West
+621,07/29/2023,1133,Daniel Vargas,mmills@hotmail.com,Ghana,564,Clothing,Jeans,5,413.32,2066.6,West
+622,08-07-2025,1771,Jennifer Torres,robert56@harris.com,Tajikistan,662,Furniture,Table,8,216.53,1732.24,North
+623,09/20/2024,1128,Victoria Rodriguez,jesusstevenson@yahoo.com,Antigua and Barbuda,568,Electronics,Headphones,6,70.01,420.06,South
+624,05-12-2023,1606,Kelly Fletcher,jonathanlopez@hotmail.com,Nepal,526,Clothing,Shoes,9,290.82,2617.38,North
+625,02-02-2024,1940,Valerie Brown,jonessharon@oliver-giles.com,Poland,572,Beauty,Face Wash,4,179.37,717.48,West
+626,02-03-2024,1075,Cory Henderson,johnsonmicheal@crawford.info,Antigua and Barbuda,624,Beauty,Lipstick,5,645.56,3227.8,West
+627,06/13/2025,1625,Maria Baker,kellycarrie@cruz.com,Bermuda,571,Sports,Tennis Racket,1,423.55,423.55,South
+628,10/22/2024,1229,Carlos Barron,robert51@vega-richmond.net,South Africa,611,Electronics,Laptop,1,957.62,957.62,North
+629,08/24/2023,1616,Heather Johnson,rhonda87@hotmail.com,Western Sahara,699,Sports,Bicycle,9,359.58,3236.22,East
+630,11-06-2025,1055,Russell Liu,christine27@hotmail.com,Angola,639,Clothing,Shoes,1,523.98,523.98,East
+631,01-05-2024,1111,Samuel Jones,elizabethwang@hotmail.com,Mexico,618,Electronics,Phone,5,124.49,622.45,East
+632,11/20/2024,1414,Taylor Hudson,burnskatie@riley-boyer.com,Libyan Arab Jamahiriya,690,Clothing,Shoes,4,263.29,1053.16,West
+633,11/15/2025,1286,Sandra Fuentes,aguilarkathryn@mills-wood.com,Lesotho,668,Beauty,Face Wash,1,820.46,820.46,North
+634,12/22/2023,1169,Robert Leblanc,kelly11@eaton-payne.com,Malawi,648,Beauty,Cream,1,85.81,85.81,East
+635,03/30/2024,1229,Renee Barnes,destinybradley@yahoo.com,Saudi Arabia,585,Beauty,Lipstick,1,395.03,395.03,East
+636,10/19/2025,1923,Melissa Shaw,margaretwoods@hotmail.com,Malaysia,514,Sports,Cricket Bat,3,220.69,662.07,North
+637,03/13/2025,1536,Charles Rodriguez,sullivantamara@hotmail.com,Spain,688,Clothing,Shoes,9,196.95,1772.55,South
+638,11/26/2023,1293,Dominique Thomas,bthomas@hotmail.com,Venezuela,524,Furniture,Desk,3,700.78,2102.34,North
+639,07/22/2023,1424,Jordan Rasmussen,dalemoody@hotmail.com,Congo,504,Furniture,Desk,6,425.07,2550.42,North
+640,10/23/2025,1423,Christine Allen,hmiller@hotmail.com,Moldova,574,Beauty,Cream,9,57.12,514.08,South
+641,11-09-2023,1959,John Herrera,nixonkyle@hotmail.com,Pakistan,565,Beauty,Lipstick,6,401.4,2408.4,West
+642,10/18/2023,1046,Jeanne Neal,hunterveronica@yahoo.com,Cuba,700,Furniture,Sofa,4,211.89,847.56,South
+643,12/23/2023,1472,Jerry Miller,lindsey22@gmail.com,Mauritius,571,Electronics,Headphones,8,483.38,3867.04,South
+644,03-11-2026,1713,Bianca Garner,cody47@ramirez-gonzalez.com,Mongolia,552,Electronics,Phone,9,234.13,2107.17,North
+645,01/17/2024,1531,Kristi Abbott,evan01@becker.com,Bhutan,649,Sports,Tennis Racket,2,970.67,1941.34,West
+646,02-07-2025,1839,Carol Rhodes,stevenssharon@massey.com,Kiribati,611,Clothing,Jeans,8,287.37,2298.96,East
+647,07/14/2023,1865,Stephen Bender,garrettclifford@dean-nicholson.info,Suriname,505,Electronics,Phone,8,622.37,4978.96,East
+648,05/13/2024,1814,Krystal Shelton,jasonlarsen@bell.com,Zimbabwe,585,Sports,Football,2,265.07,530.14,North
+649,09/19/2024,1129,Tracy Moss,rebeccamartinez@yahoo.com,Myanmar,625,Furniture,Sofa,2,141.72,283.44,South
+650,11/15/2024,1573,Christopher Williams,yaguilar@gmail.com,Nepal,620,Electronics,Laptop,8,944.86,7558.88,West
+651,01-03-2025,1276,Jessica Harris,robertdunn@yahoo.com,Latvia,614,Clothing,Shoes,4,497.35,1989.4,West
+652,04/24/2024,1308,Deanna Foster,wilsonjeffrey@rios.com,Jordan,506,Electronics,Headphones,9,707.63,6368.67,East
+653,06/27/2025,1335,Mrs. Katie Lopez DVM,fosterrodney@bailey.com,Peru,515,Sports,Cricket Bat,8,235.86,1886.88,East
+654,11-06-2023,1318,Dominique Farmer,susanlewis@gmail.com,Tonga,590,Sports,Cricket Bat,5,659.78,3298.9,West
+655,06-01-2024,1863,Rebecca Garcia,kenneth56@gmail.com,Belarus,672,Furniture,Sofa,4,742.54,2970.16,West
+656,04/15/2026,1806,Walter Brown,eroberts@hotmail.com,Aruba,678,Electronics,Headphones,8,456.7,3653.6,North
+657,06-09-2023,1053,Monique Chavez,qharrington@gmail.com,Niue,700,Electronics,Headphones,10,75.17,751.7,West
+658,05/25/2025,1431,Anita Davis,randy97@erickson-nichols.com,Armenia,607,Furniture,Chair,7,593.61,4155.27,South
+659,07-12-2023,1679,James Perez,ymullen@hotmail.com,Armenia,502,Electronics,Tablet,10,466.21,4662.1,North
+660,12-11-2025,1596,Joseph Miller,rberger@lewis.org,Netherlands,654,Clothing,Shoes,8,448.3,3586.4,East
+661,10/21/2025,1134,Monica Gomez,literesa@smith.com,Congo,606,Sports,Bicycle,10,652.88,6528.8,North
+662,03-09-2024,1351,David Collins,krausekarla@williams-garcia.com,Nigeria,614,Beauty,Cream,3,315.74,947.22,South
+663,12-08-2025,1034,Victoria Green,grahamabigail@anderson-horne.info,Andorra,501,Electronics,Laptop,5,540.11,2700.55,West
+664,07/17/2023,1088,Kevin Clark,cgonzalez@garcia.com,Estonia,605,Clothing,Jacket,10,106.89,1068.9,East
+665,07/14/2025,1261,Sarah Logan,frank01@hotmail.com,Cook Islands,694,Clothing,Jacket,4,710.83,2843.32,North
+666,12/30/2025,1723,Carol Olson,christina30@gmail.com,Maldives,565,Electronics,Laptop,2,364.37,728.74,West
+667,10/25/2023,1841,Steven Garcia,bstanton@gmail.com,Saudi Arabia,692,Electronics,Tablet,9,566.26,5096.34,West
+668,01/16/2025,1279,Dale Hayes,igonzalez@gmail.com,Senegal,606,Furniture,Sofa,4,357.83,1431.32,South
+669,02/20/2026,1409,Mr. Grant Chaney MD,andrea54@williams.com,Mayotte,519,Beauty,Face Wash,10,831.42,8314.2,North
+670,04/20/2025,1913,Paul Hernandez,ssims@bell.com,Holy See (Vatican City State),661,Furniture,Desk,9,504.7,4542.3,East
+671,03/20/2024,1930,Fernando Brown III,tracyhenry@terry.com,United States of America,599,Sports,Cricket Bat,5,275.45,1377.25,West
+672,02/14/2025,1355,Miguel Nelson,jonesjulie@gmail.com,Moldova,552,Clothing,Shoes,8,758.95,6071.6,South
+673,03/26/2025,1993,Lauren Baker,turneraaron@powers.com,Swaziland,616,Electronics,Tablet,10,768.71,7687.1,West
+674,09-08-2025,1136,Timothy Fuller,kbarnes@griffin.com,Malawi,651,Sports,Bicycle,8,176.61,1412.88,East
+675,06/26/2023,1433,Joseph Figueroa,rbrown@buchanan.com,Thailand,694,Sports,Football,7,580.61,4064.27,North
+676,10-12-2023,1839,David Campbell,alexandercampbell@hotmail.com,Central African Republic,587,Sports,Cricket Bat,6,140.03,840.18,East
+677,01/26/2025,1873,Eduardo Jackson,sharonsimmons@shea.com,Spain,637,Electronics,Tablet,3,685.06,2055.18,South
+678,11-11-2023,1182,Christopher Knox,qdavis@sparks-garza.com,Malaysia,565,Electronics,Laptop,4,914.74,3658.96,North
+679,08/15/2025,1117,Aaron Moore,thompsonmichelle@oneal.com,Mexico,606,Clothing,Jeans,9,446.14,4015.26,North
+680,10/19/2024,1421,Heather Washington,ewalker@hotmail.com,Suriname,648,Electronics,Tablet,9,118.28,1064.52,North
+681,03-11-2025,1807,Patrick Hernandez,lance03@morse-hill.com,Hong Kong,535,Furniture,Table,2,644.73,1289.46,East
+682,12/15/2024,1210,Ashley Fisher,elizabethwheeler@hotmail.com,Georgia,619,Clothing,Jeans,3,889.58,2668.74,North
+683,03/15/2025,1518,Sara Lara,christina12@callahan-salas.com,France,551,Electronics,Headphones,8,113.25,906,East
+684,02-10-2026,1713,Kayla Ray,jlogan@ellis.com,Cambodia,661,Beauty,Perfume,1,921.84,921.84,South
+685,08-02-2023,1747,Tina Mahoney,christopher87@yahoo.com,Latvia,524,Clothing,Jacket,9,680.7,6126.3,East
+686,05-05-2024,1883,Patrick Ruiz,spatterson@anderson-kim.org,Romania,700,Clothing,Jeans,4,886.83,3547.32,South
+687,02/27/2024,1367,Matthew Moore,yberry@mckenzie.com,Montenegro,646,Furniture,Table,6,913.41,5480.46,West
+688,12/21/2024,1363,Jonathan Smith,jasmine81@hotmail.com,Mongolia,611,Clothing,Jacket,6,600.07,3600.42,East
+689,12-03-2024,1913,Aaron Morales,olivervictor@yahoo.com,Switzerland,507,Clothing,T-Shirt,1,137.84,137.84,West
+690,10-07-2025,1531,Lisa Anderson,jhernandez@gmail.com,Mauritius,647,Furniture,Table,9,336.82,3031.38,South
+691,04/25/2025,1032,Tina Mitchell,velazquezleah@ruiz-glover.biz,Iraq,598,Furniture,Sofa,9,972.41,8751.69,West
+692,03-02-2025,1070,Tracy Silva,kwilson@johnson.com,American Samoa,621,Beauty,Lipstick,8,526.77,4214.16,South
+693,06-04-2023,1809,Kimberly Todd,dtran@taylor.org,Sierra Leone,576,Sports,Cricket Bat,8,768.44,6147.52,East
+694,04-10-2026,1970,Kenneth Murphy,fisherashley@hotmail.com,Libyan Arab Jamahiriya,512,Beauty,Lipstick,8,176.18,1409.44,West
+695,08-08-2024,1279,Timothy Owen,vferguson@murray.info,Moldova,524,Furniture,Table,8,532.53,4260.24,South
+696,05/30/2025,1189,Katherine Robbins,isaac98@gmail.com,Kazakhstan,511,Sports,Cricket Bat,8,197.74,1581.92,South
+697,12/18/2023,1651,Henry Archer,anguyen@gmail.com,Macao,553,Furniture,Sofa,2,777.18,1554.36,North
+698,02-02-2026,1010,Sheena Thompson,zriggs@salazar.com,Gibraltar,679,Sports,Football,5,865.33,4326.65,East
+699,01/26/2026,1214,Ryan Holmes,ortegalisa@yahoo.com,Eritrea,698,Clothing,T-Shirt,10,815.24,8152.4,East
+700,10-09-2024,1320,Elizabeth Serrano,omacdonald@gmail.com,Grenada,645,Beauty,Perfume,8,898.23,7185.84,South
+701,07/13/2023,1192,Alexis Pope,marie05@hotmail.com,Ireland,671,Electronics,Tablet,7,309,2163,East
+702,12/21/2023,1656,Bryan Smith,patricia27@miller-sanchez.com,Central African Republic,533,Clothing,Shoes,10,305.37,3053.7,West
+703,07-10-2025,1367,David Patterson,ajones@gmail.com,Montenegro,524,Sports,Bicycle,10,983.6,9836,West
+704,01-03-2025,1507,Jill Patel,virginia70@gmail.com,Cuba,680,Beauty,Cream,5,218.21,1091.05,South
+705,09/19/2023,1931,Carl Fuller,wlang@hunter.com,Falkland Islands (Malvinas),609,Furniture,Sofa,3,602.25,1806.75,North
+706,01/19/2024,1104,Shelly Gonzalez,michelehooper@lynch.biz,Maldives,561,Clothing,Jacket,1,628.82,628.82,North
+707,02-02-2026,1786,Matthew Reed,darylowen@solis.net,Papua New Guinea,672,Beauty,Face Wash,6,442.28,2653.68,East
+708,10/31/2023,1373,David Davis,sharonwilliams@gmail.com,Hungary,630,Furniture,Chair,7,109.49,766.43,East
+709,05/14/2023,1494,Kevin Noble,crawfordnicholas@santana-tucker.com,Antarctica (the territory South of 60 deg S),655,Electronics,Tablet,9,699.56,6296.04,East
+710,05/29/2025,1257,Christopher Walton,xsaunders@alvarez-rosario.org,Cote d'Ivoire,601,Electronics,Phone,5,739.12,3695.6,North
+711,11-01-2023,1707,Mary Gibson,justinjohnson@gmail.com,British Virgin Islands,564,Electronics,Tablet,10,576.79,5767.9,West
+712,06-10-2024,1346,Lauren Pollard,diazmathew@gillespie.com,Swaziland,592,Clothing,Jeans,10,302,3020,East
+713,12-01-2025,1865,Sherri Rodriguez,tamarahill@james.net,Tokelau,646,Beauty,Cream,2,672.54,1345.08,South
+714,05-05-2025,1696,Daniel Adams,wagnererin@hotmail.com,Western Sahara,629,Furniture,Chair,1,942.43,942.43,South
+715,07/27/2025,1632,Molly Dunn,rebecca47@brown.com,Solomon Islands,551,Beauty,Cream,10,304.5,3045,East
+716,07/22/2024,1005,Taylor Lewis,tylerjohnson@navarro-anderson.com,Moldova,624,Furniture,Sofa,10,889.79,8897.9,West
+717,10/30/2025,1876,Heather Payne,joanna54@gmail.com,Swaziland,650,Electronics,Headphones,2,414.09,828.18,East
+718,04-05-2026,1890,Michael Young,joel83@yahoo.com,Saint Helena,528,Electronics,Tablet,9,975.57,8780.13,West
+719,11/28/2023,1620,Jordan Walker,uharrison@gmail.com,Ghana,620,Electronics,Headphones,8,956.5,7652,South
+720,06/21/2023,1143,Kristine Brown,monicascott@yahoo.com,Nicaragua,584,Beauty,Lipstick,2,430.78,861.56,North
+721,02/20/2026,1604,Maureen Hayes,tchristian@parker-graham.com,Kyrgyz Republic,612,Clothing,T-Shirt,3,765.54,2296.62,West
+722,07/16/2025,1186,Debra Shaw,pjohnson@yahoo.com,Micronesia,547,Furniture,Table,9,128.63,1157.67,South
+723,03-02-2026,1964,Karen Jones,wilsonpaula@dunn-mcclure.com,Senegal,588,Clothing,Shoes,1,818.34,818.34,North
+724,01-08-2026,1652,Margaret Berg,emedina@robinson.com,Afghanistan,592,Sports,Bicycle,7,428.85,3001.95,West
+725,08-07-2024,1098,Danielle Gomez,markhouse@marshall.com,Madagascar,547,Clothing,T-Shirt,7,800.84,5605.88,South
+726,10-08-2025,1238,Carolyn Gonzalez,dwheeler@hotmail.com,Jersey,674,Sports,Football,10,134.66,1346.6,East
+727,04/24/2025,1363,Christina Whitney,lisasmith@carpenter-harrington.biz,Poland,533,Clothing,Jeans,4,457.83,1831.32,East
+728,01-06-2026,1272,Derrick Clark,thompsonjamie@evans.com,Malaysia,531,Beauty,Cream,8,628.53,5028.24,North
+729,05-04-2024,1721,Chad Watson,rowekaren@washington-mason.com,Holy See (Vatican City State),624,Clothing,T-Shirt,8,451.7,3613.6,West
+730,01-05-2024,1063,Christine Spencer,kimberly37@shaffer.biz,Georgia,663,Clothing,T-Shirt,5,465.65,2328.25,North
+731,12/18/2024,1563,Tammy Harris,yatesevan@dennis-love.com,Belize,688,Clothing,Jeans,2,712.86,1425.72,North
+732,04-03-2026,1421,Diana Love,gary69@green-hayden.com,Falkland Islands (Malvinas),641,Clothing,Shoes,10,389.38,3893.8,East
+733,09/16/2023,1674,Joel Woodward,williamlevy@gmail.com,Cameroon,655,Clothing,Jeans,6,137.63,825.78,West
+734,08/27/2023,1355,Jacob Crawford,hhuynh@hotmail.com,Micronesia,545,Furniture,Chair,6,310.26,1861.56,East
+735,04/16/2024,1539,Walter Acevedo,ehopkins@yahoo.com,Canada,587,Furniture,Desk,5,503.44,2517.2,South
+736,07/30/2025,1427,Donna Wright,jodiwolfe@adams.com,Switzerland,562,Beauty,Cream,2,405.75,811.5,West
+737,03/19/2024,1058,Tina Brown,thomasphillips@gmail.com,Bouvet Island (Bouvetoya),640,Sports,Tennis Racket,8,82.4,659.2,North
+738,03/23/2026,1921,Lori Elliott,hinesteresa@hotmail.com,Nicaragua,623,Clothing,Jacket,3,438.08,1314.24,West
+739,03-07-2025,1248,Peter Tate,gonzalezsteven@hotmail.com,Dominica,527,Electronics,Tablet,10,946.43,9464.3,North
+740,06-07-2023,1801,Carl Long,jamessanchez@reid.org,Andorra,651,Furniture,Table,10,297.09,2970.9,North
+741,02/19/2025,1022,Diane Daniels,vrodriguez@garza-conway.com,Macedonia,547,Electronics,Phone,1,176.82,176.82,East
+742,05-10-2023,1974,Tyler Burgess,grosspatrick@wright-white.com,Niue,524,Furniture,Table,5,883.14,4415.7,East
+743,03/30/2025,1595,Alicia Stewart,teresadavis@yahoo.com,British Virgin Islands,659,Beauty,Perfume,7,152.91,1070.37,South
+744,11-09-2023,1340,Erik Sanders,pamelasmith@yahoo.com,British Indian Ocean Territory (Chagos Archipelago),650,Beauty,Lipstick,2,933.4,1866.8,North
+745,10/19/2024,1993,Angela Martinez,hudsonleslie@shepard.com,Netherlands Antilles,661,Sports,Bicycle,3,935.34,2806.02,North
+746,03-10-2026,1386,Christina Miller DVM,williamsangela@foster-harris.org,Zambia,521,Clothing,Jeans,6,131.21,787.26,West
+747,05-05-2024,1506,Sheila Huerta,martinchristopher@ayala.com,Paraguay,548,Beauty,Cream,7,236.93,1658.51,North
+748,04/24/2025,1263,Kayla Torres,rnguyen@martin.com,Russian Federation,620,Electronics,Headphones,6,954.64,5727.84,North
+749,04/23/2025,1204,Lori Morrison,bryan97@singh.biz,Russian Federation,554,Furniture,Chair,10,665.2,6652,South
+750,02-05-2025,1590,Peter Fields,troywalsh@gmail.com,Antarctica (the territory South of 60 deg S),538,Beauty,Face Wash,8,446.07,3568.56,West
+751,10-12-2025,1645,Gregory Johnson,rossdaniel@hotmail.com,Chad,614,Furniture,Chair,5,276.55,1382.75,West
+752,10/28/2023,1408,Kirk Lopez,douglasrodriguez@baldwin.com,French Southern Territories,517,Beauty,Cream,1,62.81,62.81,West
+753,09-01-2025,1385,Sandra Berry,andrewmorris@hotmail.com,Afghanistan,669,Clothing,Jeans,9,278.1,2502.9,West
+754,05/21/2025,1125,Maxwell Wells,bridgetgill@dougherty-graham.info,Canada,566,Electronics,Laptop,9,351.25,3161.25,South
+755,07/30/2025,1606,James Rodriguez,amanda05@hotmail.com,Brazil,578,Beauty,Lipstick,9,260.23,2342.07,South
+756,01/16/2026,1189,William Foster,cbailey@yahoo.com,Liberia,600,Sports,Football,1,573.78,573.78,North
+757,01/26/2026,1258,Terry Parker,melissavargas@yahoo.com,French Polynesia,628,Furniture,Table,3,532.68,1598.04,South
+758,11/16/2023,1096,Patricia Tran,bjones@hayes-dalton.net,Tunisia,527,Electronics,Tablet,10,573.65,5736.5,South
+759,01/21/2026,1146,Wendy Hardin,medinagabriela@herrera-bishop.com,Taiwan,621,Electronics,Phone,8,727.83,5822.64,East
+760,07-06-2023,1611,Kimberly Walton,tiffanyschultz@allen.com,Papua New Guinea,646,Furniture,Chair,2,807.57,1615.14,East
+761,03/20/2025,1512,Michael Hurst,kevans@thomas.com,Burundi,671,Beauty,Lipstick,7,469.08,3283.56,South
+762,11/20/2024,1036,Melissa Stephenson,jacquelinekennedy@gmail.com,United States Minor Outlying Islands,642,Beauty,Perfume,3,801.02,2403.06,North
+763,12/26/2024,1520,Alyssa Perkins,sarahwalsh@hotmail.com,Liberia,515,Sports,Cricket Bat,5,166.72,833.6,North
+764,05/21/2023,1791,Charles Smith,qrobinson@keller-stone.info,Egypt,608,Furniture,Table,5,717.79,3588.95,North
+765,03-10-2024,1234,Brandon Smith,tyler02@floyd.com,Liberia,570,Furniture,Sofa,5,593.08,2965.4,North
+766,06-12-2023,2000,Michael Porter,charlesolson@serrano.com,Syrian Arab Republic,656,Electronics,Laptop,8,805.54,6444.32,East
+767,12/17/2025,1135,Jason Morris,fcosta@perez.biz,Namibia,656,Furniture,Table,5,742.85,3714.25,East
+768,09/29/2025,1214,Kevin Clark,tracyleblanc@gmail.com,Montserrat,515,Electronics,Phone,8,209.59,1676.72,North
+769,08-09-2023,1529,Clinton Woods,wjennings@pace-allen.com,Montenegro,642,Beauty,Perfume,10,539.64,5396.4,South
+770,04/13/2026,1923,Charles Escobar,mathischarles@yahoo.com,Malta,688,Furniture,Chair,7,162.58,1138.06,North
+771,09/26/2023,1100,Collin Black,cody48@gmail.com,Taiwan,545,Beauty,Perfume,1,736.81,736.81,North
+772,05/29/2024,1927,Christopher Macdonald,cruzchristine@gonzalez.com,British Indian Ocean Territory (Chagos Archipelago),527,Furniture,Chair,2,701.78,1403.56,East
+773,02/22/2025,1275,David Simmons,lopezsean@yahoo.com,Iraq,502,Electronics,Headphones,10,119.67,1196.7,South
+774,04/15/2024,1103,Joseph Woodward,dhill@henry.com,Paraguay,596,Sports,Football,2,683.04,1366.08,South
+775,11/27/2024,1545,Scott Jones,alyssagarcia@wang.net,Ethiopia,635,Furniture,Desk,7,948.17,6637.19,West
+776,03-09-2026,1838,Amy Hall,cnguyen@hotmail.com,Turks and Caicos Islands,667,Electronics,Tablet,2,216.26,432.52,East
+777,10/15/2025,1692,Danielle Williams,copelandfrederick@harvey.com,Zimbabwe,696,Electronics,Headphones,7,64.41,450.87,West
+778,11-02-2025,1302,Edwin Ramos,mathisemily@yahoo.com,Romania,523,Sports,Football,3,208.86,626.58,West
+779,08/13/2023,1359,Malik Sexton,campbelldanielle@pierce-mitchell.org,Marshall Islands,584,Beauty,Face Wash,10,905.96,9059.6,South
+780,11/14/2023,1737,John Mccoy,kingraymond@johnson-johnson.info,Saint Kitts and Nevis,643,Beauty,Face Wash,4,635.15,2540.6,East
+781,03/18/2024,1276,Breanna Perez,allen63@blackwell-alvarado.com,Central African Republic,535,Furniture,Desk,5,908.5,4542.5,East
+782,05-10-2025,1305,Charles Collins,melissa75@yahoo.com,Japan,522,Furniture,Desk,4,798.21,3192.84,East
+783,05-04-2024,1817,Joshua Villa III,joseph03@leblanc.biz,Madagascar,572,Beauty,Perfume,5,467.78,2338.9,East
+784,11/18/2023,1344,Kayla Conner,castillochristopher@yahoo.com,Vietnam,504,Clothing,T-Shirt,4,324.92,1299.68,North
+785,07-04-2025,1962,Paige Barr,chasebrandi@yahoo.com,Guernsey,650,Beauty,Lipstick,6,912.96,5477.76,North
+786,04-06-2026,1245,Michelle Ramirez,dgarcia@hotmail.com,Iceland,617,Electronics,Phone,7,464.63,3252.41,West
+787,10/26/2023,1864,Jason Perry Jr.,ellisapril@gmail.com,Madagascar,639,Beauty,Lipstick,9,513.09,4617.81,East
+788,02/16/2025,1162,Matthew Wolf,rickybush@yahoo.com,Saint Martin,632,Beauty,Lipstick,9,870.57,7835.13,North
+789,01/24/2026,1728,David Andrews,melvinmorales@johnson-tate.net,Maldives,642,Beauty,Perfume,10,347.81,3478.1,East
+790,06/26/2024,1998,Dawn Medina,pstevenson@richardson.org,Niue,644,Clothing,Jacket,8,84.19,673.52,East
+791,01-03-2025,1446,Luis Perry,schoi@sanchez.biz,Saint Barthelemy,600,Furniture,Desk,10,551.49,5514.9,East
+792,07-12-2024,1513,Marissa Carter,lisa46@gmail.com,Christmas Island,668,Clothing,Jeans,4,626.88,2507.52,South
+793,01/21/2024,1654,Glen Morrison,schmidtkelly@gmail.com,Guam,593,Furniture,Table,10,579.95,5799.5,North
+794,07-12-2024,1696,Megan Williams,xburns@hotmail.com,Mozambique,668,Beauty,Face Wash,6,893.05,5358.3,South
+795,11/19/2024,1297,Jeremy Landry,romanrebecca@chapman.com,Japan,574,Sports,Bicycle,6,465.71,2794.26,West
+796,11/18/2023,1790,Sean Estes,anitagraham@yahoo.com,Tanzania,579,Clothing,Shoes,8,724.66,5797.28,West
+797,01/22/2026,1887,Jamie Robinson,bushkyle@young.com,Burkina Faso,660,Clothing,Shoes,9,866.84,7801.56,South
+798,11/18/2023,1359,Sarah Bell,scottzavala@hill.com,Jordan,668,Sports,Tennis Racket,1,744.71,744.71,West
+799,02-09-2025,1215,James Farley,freemantraci@hotmail.com,Antarctica (the territory South of 60 deg S),684,Sports,Tennis Racket,6,400.41,2402.46,West
+800,09-08-2025,1295,Rodney Murphy,tammybarnett@schmidt.com,Bahamas,515,Sports,Football,8,959.16,7673.28,South
+801,09/13/2025,1539,Alison Parsons,bairdgregory@mann.net,Korea,527,Sports,Football,3,640.62,1921.86,North
+802,11-09-2024,1857,Robert Olson,nhughes@hotmail.com,Svalbard & Jan Mayen Islands,687,Sports,Bicycle,3,414.49,1243.47,West
+803,09/15/2023,1226,Rebecca Gray,jonathanbrown@hotmail.com,Mali,531,Electronics,Phone,2,328.21,656.42,East
+804,02/19/2025,1100,Thomas Kirk,rachelcollier@young.com,Iceland,638,Electronics,Phone,4,280.98,1123.92,East
+805,07-01-2023,1038,Julia White,gmerritt@smith-woods.com,Sao Tome and Principe,562,Furniture,Table,4,614.04,2456.16,North
+806,11-09-2023,1371,James James,pcook@hotmail.com,Pitcairn Islands,699,Electronics,Tablet,5,978.53,4892.65,South
+807,02-01-2026,1386,Amy Stephenson,nicholas98@hotmail.com,Liberia,550,Furniture,Chair,10,930.88,9308.8,West
+808,08/30/2023,1218,Kelly Ford,rebeccamcpherson@gmail.com,Niue,591,Furniture,Chair,3,694.63,2083.89,South
+809,04/19/2024,1031,Lisa Wilson,brendalee@thomas.com,United States of America,556,Clothing,Jeans,6,978.96,5873.76,South
+810,08/17/2023,1054,Susan Adams,jackramirez@schroeder.net,United Kingdom,638,Electronics,Tablet,4,520.73,2082.92,East
+811,06/17/2024,1458,Amy Henderson,copelandvalerie@cole.org,Grenada,537,Clothing,Shoes,4,954.27,3817.08,South
+812,02-07-2026,1325,Frank Jones,julie88@sullivan.com,Norfolk Island,603,Beauty,Perfume,6,554.86,3329.16,West
+813,10-10-2025,1950,Howard Thompson,john32@yahoo.com,Turkey,568,Clothing,Jacket,10,437.56,4375.6,East
+814,12-02-2023,1016,David Jones,mary79@sosa.com,Kuwait,516,Clothing,Jacket,4,441.04,1764.16,North
+815,06/18/2024,1117,Laura Bates,qward@burgess-waters.org,Sweden,515,Furniture,Table,10,464.01,4640.1,South
+816,05/27/2023,1501,Kyle Mason,uhurst@chaney.info,Guernsey,558,Electronics,Phone,10,403.92,4039.2,East
+817,02/20/2024,1516,Erin Vance,feliciasmith@douglas.biz,Cayman Islands,605,Clothing,Jacket,6,131.37,788.22,North
+818,03/30/2025,1977,Michele Murray,jeffrey36@hodge-lynch.com,Burkina Faso,548,Sports,Tennis Racket,9,303.06,2727.54,North
+819,06/18/2025,1446,Darren Wright,molly85@gmail.com,Myanmar,566,Electronics,Tablet,4,571.03,2284.12,South
+820,09-12-2023,1905,Melvin King,ogarcia@yahoo.com,Grenada,675,Furniture,Chair,7,612.08,4284.56,East
+821,09-11-2023,1364,Tyler King,reyescarolyn@yahoo.com,Zambia,653,Sports,Bicycle,5,536.69,2683.45,West
+822,01/21/2024,1968,Charles Lawrence,corteztroy@anderson.info,Macedonia,623,Clothing,Shoes,7,481.56,3370.92,North
+823,05/28/2023,1603,Jenna Hunter,moradaniel@gmail.com,Maldives,609,Furniture,Table,9,741.2,6670.8,South
+824,03/31/2025,1351,Lori Collins,wstevens@gmail.com,Armenia,552,Furniture,Desk,1,377.97,377.97,North
+825,09-08-2025,1451,Tammy Alvarado,browndonna@mcguire-oconnor.com,Serbia,560,Sports,Tennis Racket,6,993.3,5959.8,North
+826,11-09-2025,1101,Karen Chavez,nserrano@hotmail.com,Togo,550,Sports,Tennis Racket,8,369.17,2953.36,East
+827,08/23/2024,1255,Mr. Michael Berger DDS,jasmine56@gmail.com,Venezuela,639,Electronics,Laptop,4,585.53,2342.12,East
+828,05/27/2023,1498,Mr. Jesse Black,uweber@butler.info,Dominica,572,Beauty,Lipstick,8,858.73,6869.84,South
+829,04-12-2025,1396,Michael Howard,monicawilson@jimenez.com,Panama,686,Furniture,Desk,7,166.12,1162.84,South
+830,03/31/2026,1701,Adam Hunt,collinsadam@gmail.com,Swaziland,696,Electronics,Tablet,5,963.6,4818,South
+831,06-06-2024,1780,Derrick Downs,nathan57@smith-thompson.com,Jersey,698,Electronics,Tablet,6,558.06,3348.36,North
+832,10-09-2023,1469,Thomas Lang,ogreene@estrada.net,Serbia,571,Beauty,Cream,9,79.61,716.49,West
+833,03/17/2024,1137,Kaitlyn Walker,peter44@yahoo.com,Belize,633,Furniture,Desk,9,120.53,1084.77,North
+834,08/13/2025,1174,Matthew Harris,jeffreywhite@yahoo.com,Congo,543,Furniture,Table,8,290.25,2322,East
+835,08-11-2023,1449,Katherine Trevino,courtneyjacobs@gmail.com,Jamaica,667,Clothing,Shoes,2,755.64,1511.28,West
+836,08-03-2023,1847,Angel Bell,xwilson@porter-smith.biz,Trinidad and Tobago,663,Clothing,Jeans,10,383.76,3837.6,North
+837,04-05-2024,1598,Alyssa Fowler,edwardleonard@yahoo.com,Tonga,538,Sports,Football,8,127.89,1023.12,West
+838,09-04-2023,1159,Danny Peterson,andrewbutler@hotmail.com,Bangladesh,611,Electronics,Laptop,10,247.72,2477.2,North
+839,06/30/2024,1213,Michael Johnson,cameronhall@hotmail.com,Bangladesh,544,Furniture,Desk,10,92.43,924.3,South
+840,07/29/2024,1924,Sean Allen,ramirezchristopher@beck.com,Eritrea,590,Electronics,Laptop,3,681.97,2045.91,West
+841,09-05-2023,1232,Edward Lyons,smithrebecca@hotmail.com,Morocco,630,Furniture,Chair,5,214.11,1070.55,North
+842,05-04-2025,1004,Dennis Drake,morgancurry@yahoo.com,Taiwan,619,Sports,Tennis Racket,1,437.37,437.37,West
+843,08/16/2024,1721,Joshua Larson,tonya58@chambers-bailey.com,Romania,681,Furniture,Chair,5,719.31,3596.55,South
+844,09/19/2024,1657,Jennifer Lam,andrew15@barrera.info,Korea,678,Beauty,Cream,2,537.95,1075.9,South
+845,10/18/2025,1403,James Calhoun,dwatkins@hotmail.com,Tuvalu,681,Electronics,Headphones,7,465.42,3257.94,South
+846,04-03-2025,1775,Michael Bailey,dickersonscott@hotmail.com,Romania,520,Electronics,Headphones,4,757.33,3029.32,West
+847,03-12-2024,1202,Rachel Williams,jessicamunoz@hotmail.com,Monaco,628,Sports,Bicycle,9,307.21,2764.89,East
+848,08-12-2023,1437,Dr. Brian Davis,loretta80@dennis-leach.biz,Tunisia,506,Electronics,Phone,3,834.14,2502.42,South
+849,01/13/2025,1103,Angela Johnson,jessicagomez@fernandez.com,Liberia,609,Sports,Cricket Bat,4,658.36,2633.44,West
+850,01/29/2024,1197,Richard Castillo,julievilla@brown.com,Czech Republic,615,Furniture,Table,4,146.19,584.76,North
+851,01/17/2026,1776,Ian Freeman,erincollins@gmail.com,American Samoa,520,Sports,Football,5,274.22,1371.1,North
+852,02-02-2026,1589,Douglas Maxwell,tbernard@rodriguez.com,Micronesia,567,Beauty,Face Wash,4,782.43,3129.72,East
+853,01-07-2024,1230,Fred Allen,mmorse@jones.org,Jamaica,653,Furniture,Chair,9,353.77,3183.93,South
+854,05-07-2026,1050,John Diaz,hannahwarren@gmail.com,Spain,542,Sports,Tennis Racket,6,610.42,3662.52,South
+855,04/13/2025,1225,Zachary Mitchell,beth40@marshall.info,New Caledonia,585,Beauty,Lipstick,5,54.3,271.5,West
+856,05/27/2025,1019,Kathryn Mayer,jillian64@yahoo.com,Montserrat,512,Sports,Football,1,286.88,286.88,West
+857,03/25/2024,1567,Jeremy Forbes,randall82@nicholson-terrell.com,Kuwait,590,Furniture,Sofa,3,422.79,1268.37,South
+858,07-02-2023,1451,Jennifer Rice,brownamy@gmail.com,Paraguay,592,Furniture,Table,8,975.47,7803.76,West
+859,11/24/2025,1906,Rachel Graham,alexandermcdonald@yahoo.com,Ireland,533,Furniture,Chair,2,461.37,922.74,East
+860,10/19/2025,1785,Brenda Robinson,stewartelizabeth@gmail.com,Antarctica (the territory South of 60 deg S),700,Furniture,Sofa,5,990.76,4953.8,North
+861,04-08-2025,1596,Charles Chambers,ichavez@ford.com,Singapore,690,Beauty,Cream,6,831.49,4988.94,South
+862,04/22/2026,1547,Michael Rose,jenkinsjody@gmail.com,Botswana,653,Electronics,Phone,1,607.05,607.05,North
+863,07/22/2025,1934,Melinda Warren,briangeorge@hotmail.com,Israel,523,Furniture,Table,2,933.08,1866.16,North
+864,01-08-2026,1146,Gerald Floyd,dmorrow@gmail.com,Nepal,662,Sports,Bicycle,6,670.27,4021.62,South
+865,08/27/2024,1473,Roy Wolfe,geraldbooker@hotmail.com,Anguilla,502,Sports,Cricket Bat,9,191.19,1720.71,East
+866,07/25/2023,1081,Jennifer Carr,susanlozano@buck.com,Antarctica (the territory South of 60 deg S),522,Beauty,Face Wash,7,949.11,6643.77,East
+867,04/28/2026,1493,Michelle Matthews,jsmith@davis-rosales.info,Ethiopia,590,Furniture,Table,3,304.52,913.56,East
+868,03/18/2026,1828,Jeffrey Johnson,valerie69@hotmail.com,Tajikistan,557,Sports,Bicycle,8,80.97,647.76,South
+869,09-08-2023,1046,Rebecca Massey,williammyers@taylor-cook.com,Peru,539,Electronics,Laptop,8,235.88,1887.04,West
+870,07/17/2024,1150,Kyle Griffin,wheelerjesus@weiss.biz,Martinique,591,Electronics,Tablet,5,981.29,4906.45,East
+871,11-09-2025,1142,Justin Oneal,theresa79@brown.biz,Netherlands Antilles,669,Clothing,T-Shirt,5,356.87,1784.35,East
+872,06/30/2024,1403,David Mendez,callen@yahoo.com,Bolivia,647,Sports,Cricket Bat,2,448.97,897.94,West
+873,03/30/2024,1679,Donna Harris,ryan99@lee-erickson.com,United States Minor Outlying Islands,572,Sports,Football,6,815.77,4894.62,South
+874,09-04-2025,1840,Robert Clark,astone@jones-johnson.com,Bouvet Island (Bouvetoya),592,Electronics,Tablet,4,306.68,1226.72,South
+875,06-03-2025,1480,Diana Pearson,bward@russell-dean.info,Guadeloupe,674,Sports,Bicycle,9,352.56,3173.04,North
+876,06/18/2024,1294,Alan Arroyo,henry92@ford.info,Central African Republic,507,Beauty,Lipstick,4,611.83,2447.32,West
+877,01/22/2025,1209,Hannah Bullock,paige68@baldwin.com,Canada,668,Sports,Bicycle,7,874.19,6119.33,South
+878,04/24/2026,1610,Tammy Jones,scott22@yahoo.com,Bosnia and Herzegovina,547,Beauty,Perfume,8,673.52,5388.16,West
+879,09/13/2023,1444,David Miller,matthewburch@gmail.com,Nigeria,650,Beauty,Lipstick,2,491.78,983.56,East
+880,12-09-2024,1505,Bridget Miller,michaelballard@gmail.com,Ecuador,615,Beauty,Perfume,1,221.41,221.41,North
+881,10-12-2024,1775,Eric Ball,jessica93@mckee.biz,Libyan Arab Jamahiriya,643,Clothing,T-Shirt,8,113.05,904.4,North
+882,09/27/2024,1315,Mark Huffman,zwoods@nichols.org,Myanmar,501,Clothing,Jeans,5,994.19,4970.95,East
+883,11/21/2023,1310,Sydney Hall,isabelhall@hall-harrison.com,Saint Pierre and Miquelon,667,Beauty,Lipstick,1,820.75,820.75,East
+884,04-03-2026,1581,Noah Barnes,kimberlylarson@mitchell-carter.net,Mauritania,576,Sports,Football,7,204.06,1428.42,East
+885,11/28/2024,1180,Elizabeth Miller,jason84@warren.com,Saint Martin,522,Clothing,Jacket,3,984.19,2952.57,South
+886,08/15/2023,1018,Jocelyn Anderson,keith55@miller.com,Qatar,524,Electronics,Phone,8,240.93,1927.44,North
+887,05/20/2024,1805,Kristy Clarke,lpierce@perry.com,Cayman Islands,522,Electronics,Laptop,2,131.9,263.8,North
+888,12-10-2023,1712,Marcus Short,oerickson@gmail.com,Tunisia,567,Beauty,Cream,4,128.07,512.28,East
+889,03-05-2026,1099,Zachary Burns MD,cassandrahunt@yahoo.com,Brunei Darussalam,642,Furniture,Sofa,5,282.2,1411,West
+890,08/28/2025,1704,Linda Boyd,gklein@johnson-anthony.net,Bolivia,665,Clothing,Shoes,8,323.64,2589.12,North
+891,08/20/2024,1456,Robert Harris,ubarron@yahoo.com,Tanzania,537,Clothing,Shoes,3,902.49,2707.47,South
+892,06-04-2024,1754,Jennifer Blackburn,charlespetersen@hotmail.com,Papua New Guinea,513,Clothing,Jacket,7,830.12,5810.84,West
+893,04/28/2024,1361,Erin Carrillo,olewis@hotmail.com,United States Minor Outlying Islands,621,Clothing,Shoes,8,364.37,2914.96,North
+894,06-11-2023,1178,Anthony Soto,murphydavid@ingram-ward.com,Nigeria,546,Sports,Football,7,932.55,6527.85,West
+895,06/17/2024,1463,Dennis Adams,williamstasha@holland-hale.biz,Pitcairn Islands,500,Sports,Football,1,964.44,964.44,East
+896,07/17/2023,1415,Lisa Romero,john33@jackson.com,Nicaragua,668,Beauty,Face Wash,10,917.47,9174.7,East
+897,11/17/2025,1474,Megan Escobar,talexander@nelson.com,Gibraltar,586,Electronics,Headphones,4,210.58,842.32,West
+898,07/30/2023,1051,Kevin Cannon,michaelmartin@yahoo.com,Botswana,513,Beauty,Perfume,10,235.67,2356.7,North
+899,05/15/2023,1956,Mary Hayes,smithfrank@butler-davis.com,Tanzania,529,Sports,Cricket Bat,3,217.48,652.44,North
+900,06-12-2025,1804,Shawn Lewis,cabrerajoseph@yahoo.com,Honduras,583,Beauty,Perfume,4,305.93,1223.72,East
+901,07-09-2025,1397,Wesley Bowers,logan43@gmail.com,Kenya,653,Beauty,Perfume,4,898.87,3595.48,South
+902,05-10-2024,1760,Lisa Wilson,kristy70@hotmail.com,Serbia,607,Beauty,Perfume,3,803.53,2410.59,North
+903,12-02-2025,1756,Miguel Berry,waynetorres@scott.info,Malta,502,Clothing,Jeans,7,967.91,6775.37,North
+904,11-07-2024,1048,Jasmine Molina,rbanks@hammond-wilson.info,Slovakia (Slovak Republic),654,Furniture,Table,8,837.83,6702.64,North
+905,11/14/2025,1228,Regina Flores,todd79@gmail.com,Bosnia and Herzegovina,679,Sports,Football,10,557.4,5574,South
+906,11/20/2025,1177,Alan French,webblaura@hotmail.com,Denmark,658,Sports,Tennis Racket,6,888.25,5329.5,West
+907,05/22/2025,1537,Sharon Taylor,jlopez@yahoo.com,Slovenia,613,Sports,Cricket Bat,1,955.45,955.45,West
+908,07-07-2024,1252,Kimberly Quinn,jenniferboone@cox-sharp.org,Mayotte,548,Electronics,Phone,1,355.92,355.92,North
+909,11/20/2024,1679,Jacob Mcdonald,dawnanderson@hotmail.com,Liechtenstein,641,Clothing,Jeans,2,653.84,1307.68,West
+910,01/24/2024,1796,Victoria Fuller,salinasrachel@jackson.com,Guyana,502,Beauty,Face Wash,9,519.61,4676.49,South
+911,01/28/2026,1877,Mrs. Barbara Cobb DDS,robert25@hotmail.com,Grenada,600,Beauty,Cream,4,347.56,1390.24,South
+912,03-11-2026,1113,Luis Gregory,monicawallace@yahoo.com,Tajikistan,584,Clothing,Shoes,10,62.09,620.9,East
+913,03/18/2025,1551,Jenna Hamilton,kimgabriel@rhodes-hart.com,Mexico,572,Clothing,Shoes,10,578.99,5789.9,West
+914,04/28/2026,1220,Madeline Sanchez,kelseybooth@hotmail.com,Ghana,692,Furniture,Sofa,10,472.83,4728.3,West
+915,10-10-2023,1003,Jonathan Palmer,stephenholmes@hotmail.com,Congo,557,Furniture,Desk,7,803.41,5623.87,West
+916,06-09-2023,1816,Mary Thomas,zlee@monroe.com,Italy,645,Beauty,Lipstick,1,982.32,982.32,South
+917,12/24/2024,1737,Mathew Rodriguez,khill@yahoo.com,Lebanon,657,Beauty,Perfume,1,470.06,470.06,West
+918,06-09-2025,1646,Vanessa Mitchell,pshaw@bell.com,Suriname,539,Electronics,Headphones,3,324.75,974.25,West
+919,05/22/2025,1597,Kristina Lynch,rodriguezbrooke@yahoo.com,Eritrea,655,Beauty,Lipstick,8,979.12,7832.96,East
+920,02-08-2026,1749,Chad Wilson,mitchell18@hotmail.com,Nigeria,569,Sports,Tennis Racket,4,895.31,3581.24,West
+921,10-04-2025,1224,Jim Harrell,cliffordsanders@yahoo.com,Yemen,536,Sports,Cricket Bat,3,117.38,352.14,West
+922,03/30/2025,1060,Jordan Murillo,woodsjohn@yahoo.com,Mali,515,Sports,Football,2,555.44,1110.88,East
+923,07-05-2023,1325,Vanessa Harrison,kristine63@taylor.biz,Bangladesh,618,Sports,Bicycle,4,54.47,217.88,North
+924,02/16/2025,1260,John Turner,bball@gmail.com,Reunion,697,Sports,Football,10,382.76,3827.6,West
+925,02/28/2025,1587,Alexander Spence,cohenmichael@young-stuart.com,Zambia,657,Furniture,Desk,8,612.45,4899.6,North
+926,12/19/2024,1254,Anthony Petty,mandycampos@lopez-pope.com,Seychelles,600,Clothing,T-Shirt,10,506.76,5067.6,South
+927,04-04-2025,1579,Michelle Garcia,bradleyjessica@rosales.com,El Salvador,545,Beauty,Face Wash,5,504.64,2523.2,South
+928,06/15/2024,1860,Jennifer Flynn,wilsoncourtney@hotmail.com,Egypt,655,Furniture,Sofa,9,848.06,7632.54,North
+929,03/31/2025,1821,Diana Morris,laurenwelch@hoffman.info,Comoros,509,Sports,Tennis Racket,8,146.46,1171.68,East
+930,09/19/2025,1187,Samantha May,mvalenzuela@pope.com,Macao,591,Sports,Football,3,790.57,2371.71,East
+931,11-10-2025,1985,Michelle Harvey,duncanjohn@hotmail.com,Azerbaijan,559,Furniture,Desk,1,516.11,516.11,West
+932,02/25/2025,1084,Stephanie Bennett,iherrera@yahoo.com,Tajikistan,643,Beauty,Cream,10,56.5,565,North
+933,10/30/2023,1172,Stacey Castillo,ywatson@gmail.com,Slovenia,632,Furniture,Chair,6,709.76,4258.56,West
+934,01/14/2026,1419,Yesenia Hamilton,tammy85@yahoo.com,Bahrain,647,Electronics,Headphones,5,157.45,787.25,South
+935,06/28/2025,1126,Christopher Torres,danielle47@yahoo.com,Rwanda,687,Furniture,Chair,7,56.27,393.89,South
+936,08/16/2023,1417,Mrs. Kelly Stout,latoya91@foster.com,Bahamas,582,Furniture,Desk,6,648.43,3890.58,West
+937,05/24/2023,1866,Jennifer Sullivan,katherine19@gmail.com,Ecuador,594,Beauty,Cream,1,612.63,612.63,South
+938,07/14/2024,1229,Robin Jackson,andrewdavis@hotmail.com,Colombia,571,Clothing,Shoes,4,279.94,1119.76,West
+939,12/16/2024,1251,Deborah Randolph,bhanson@robertson.net,France,677,Clothing,Shoes,4,240.44,961.76,West
+940,05-09-2025,1240,Timothy House,dunlapronald@lewis.com,Northern Mariana Islands,629,Furniture,Desk,5,923.78,4618.9,East
+941,05-11-2024,1165,Morgan White,amber43@gmail.com,Sudan,680,Furniture,Chair,2,950.41,1900.82,North
+942,12-11-2024,1557,Lisa Kirk,stephanie57@wallace.com,Spain,616,Furniture,Desk,8,770.81,6166.48,North
+943,11-12-2023,1070,Alexander Davis,megan64@gmail.com,Peru,534,Electronics,Laptop,1,876.04,876.04,North
+944,04-09-2024,1211,John Hester,walkeramy@collier-santos.info,Togo,642,Furniture,Chair,9,489.88,4408.92,East
+945,10/24/2025,1710,Bradley Morse DDS,adrianwright@hotmail.com,Cambodia,611,Furniture,Chair,3,129.12,387.36,East
+946,11-11-2023,1359,Jeffery Greer,bbell@gmail.com,Anguilla,653,Beauty,Cream,2,496.83,993.66,East
+947,10/14/2025,1707,Miss Jennifer George,gwilson@lee.com,Cote d'Ivoire,534,Electronics,Phone,5,248.1,1240.5,West
+948,02/14/2026,1065,Amanda Stewart,williamsonjeremy@gmail.com,Macedonia,700,Sports,Bicycle,7,492.06,3444.42,South
+949,08/28/2024,1796,Lisa Crawford,hjones@edwards.info,Denmark,695,Electronics,Headphones,2,230.38,460.76,South
+950,06/21/2024,1748,Joshua Smith,karen19@hotmail.com,Tanzania,678,Clothing,Jeans,10,952.15,9521.5,West
+951,08-08-2024,1672,Samantha Gregory,michael62@butler.com,Canada,558,Furniture,Table,4,352.44,1409.76,North
+952,08/24/2024,1928,James Ryan,shaneoliver@hotmail.com,Indonesia,552,Furniture,Table,6,597.28,3583.68,East
+953,12-07-2023,1857,Pamela Jones,davisdavid@smith.com,Eritrea,618,Clothing,T-Shirt,4,279.44,1117.76,West
+954,06/21/2025,1033,Erin Schneider,gtyler@washington-solis.com,Suriname,622,Furniture,Desk,8,934.55,7476.4,West
+955,04-07-2025,1647,Max Tyler,juanbailey@hotmail.com,United Arab Emirates,632,Beauty,Cream,9,455.01,4095.09,North
+956,08/25/2025,1775,Lori Wyatt,amy93@cruz.info,Cape Verde,508,Sports,Bicycle,9,328.19,2953.71,South
+957,12-06-2024,1264,Mike Cummings,ehickman@montgomery-coleman.net,Turkey,605,Beauty,Face Wash,6,350.34,2102.04,North
+958,01/23/2025,1363,Mrs. Megan Wallace DDS,rhondamiranda@hotmail.com,Yemen,510,Sports,Football,7,541.67,3791.69,North
+959,07/17/2024,1897,Daniel Shepherd,amber91@vance.net,Chile,625,Clothing,Jacket,5,731.26,3656.3,South
+960,09-04-2024,1766,Danielle Phillips,veronica60@gmail.com,Guatemala,536,Clothing,Shoes,1,207.4,207.4,North
+961,07/22/2023,1660,Amanda Reyes,calvin37@pearson-fox.com,Christmas Island,640,Electronics,Tablet,5,877.08,4385.4,North
+962,11/22/2024,1849,Kenneth Charles,ajackson@rodriguez-nicholson.com,Brazil,504,Beauty,Face Wash,6,322.58,1935.48,West
+963,05/22/2025,1021,Kent Castillo,dvasquez@hotmail.com,Puerto Rico,643,Sports,Tennis Racket,10,73.09,730.9,West
+964,06/13/2024,1988,Hannah Carroll,qwoods@fox.com,Gambia,628,Beauty,Cream,10,948.19,9481.9,West
+965,02-11-2024,1166,Victor Diaz,qday@parrish.com,Solomon Islands,544,Clothing,Shoes,6,145.83,874.98,West
+966,01-09-2024,1173,Steven Castro,nelsonjeremy@hubbard.com,Turkmenistan,552,Sports,Bicycle,1,125.31,125.31,North
+967,07-10-2025,1209,Jason Burton,crystal23@gmail.com,Guatemala,591,Beauty,Face Wash,3,246.18,738.54,North
+968,12-10-2025,1285,Jeffrey Bullock,mreyes@hotmail.com,Reunion,673,Sports,Bicycle,4,946.59,3786.36,South
+969,01/31/2026,1150,Kathy Smith,hartlaura@hotmail.com,Malta,578,Furniture,Sofa,8,854.64,6837.12,West
+970,08/25/2025,1516,Katherine Leblanc,barrondiana@cobb.com,Syrian Arab Republic,657,Sports,Bicycle,9,486.42,4377.78,South
+971,11-05-2023,1426,Jeffery Collins,mooresheri@yahoo.com,Mauritius,633,Electronics,Tablet,6,593.25,3559.5,North
+972,12-08-2024,1314,Brian Robbins,lindahenry@evans.net,United States Virgin Islands,554,Beauty,Cream,7,982.65,6878.55,North
+973,05-06-2025,1726,Christian Woodward,thomascastro@hughes.com,Panama,521,Beauty,Perfume,5,663.24,3316.2,South
+974,02-03-2025,1989,Lisa Carter,andersonscott@hotmail.com,Cuba,598,Furniture,Chair,8,146.83,1174.64,South
+975,11/27/2025,1447,Brandon Reynolds,bradleymonroe@yahoo.com,Chad,611,Sports,Cricket Bat,8,907.21,7257.68,East
+976,03/17/2025,1782,Maria Mitchell,nreed@garcia.info,Lebanon,572,Electronics,Phone,7,716.42,5014.94,North
+977,10-07-2023,1711,Karen Phillips,katherine62@gmail.com,Burundi,636,Sports,Cricket Bat,10,698.7,6987,East
+978,06/16/2023,1662,David Shaw,mark53@yahoo.com,Saint Lucia,608,Beauty,Face Wash,2,357.87,715.74,East
+979,11/20/2023,1047,Deanna Franklin,alejandraford@gmail.com,Somalia,597,Sports,Cricket Bat,10,61.83,618.3,West
+980,02/16/2026,1547,Dr. Theresa Thompson MD,adambradshaw@hotmail.com,United States of America,559,Electronics,Laptop,10,204.74,2047.4,South
+981,05/26/2023,1590,Angel Smith,jennifer05@butler.info,Jamaica,514,Clothing,Jacket,1,526.93,526.93,North
+982,07-05-2024,1487,Alicia Palmer,kristenking@rivas.com,Rwanda,589,Electronics,Laptop,4,363.12,1452.48,East
+983,02/25/2025,1087,Brian Hoffman,ryanrodriguez@hotmail.com,Singapore,552,Beauty,Perfume,9,494.53,4450.77,South
+984,01/29/2025,1341,Darrell Peterson,nolanjustin@hotmail.com,Fiji,641,Electronics,Tablet,3,225.09,675.27,East
+985,05/30/2024,1162,Benjamin Tran,tamaraevans@gmail.com,Denmark,653,Furniture,Desk,9,100.4,903.6,West
+986,01/22/2025,1640,Jennifer Faulkner,vargasmichele@yahoo.com,Reunion,530,Clothing,Jacket,1,155.26,155.26,South
+987,10-02-2024,1780,Madison Morris,plopez@hotmail.com,Western Sahara,513,Furniture,Chair,6,688.16,4128.96,North
+988,08/27/2025,1257,Amanda Murphy,lisa05@cooper-herring.com,Niger,536,Clothing,Jeans,1,304.39,304.39,South
+989,08/16/2024,1136,Megan Rogers,angelaturner@yahoo.com,Spain,574,Furniture,Sofa,7,94.85,663.95,West
+990,12-06-2023,1927,Joshua Baker,cheryloneill@gmail.com,Tonga,687,Sports,Cricket Bat,4,232.01,928.04,North
+991,11/16/2025,1924,Jessica Robinson,andrew54@hotmail.com,Argentina,567,Clothing,Shoes,6,166.16,996.96,West
+992,10/28/2023,1183,Aaron Jackson,vgarcia@fletcher-davis.org,Cyprus,508,Clothing,Jeans,8,840.1,6720.8,East
+993,07-04-2025,1827,Peter Jones,kclark@yahoo.com,Latvia,617,Furniture,Desk,9,330.99,2978.91,South
+994,08-04-2025,1588,Michael Henson,shannonjohn@peterson-holder.com,Moldova,573,Electronics,Laptop,8,923.4,7387.2,North
+995,04-12-2025,1131,Timothy Carter,april87@evans-garcia.com,Belize,679,Furniture,Sofa,6,98.29,589.74,West
+996,12/21/2024,1556,Casey Flowers,audreytorres@yahoo.com,Nauru,577,Beauty,Lipstick,1,256.4,256.4,East
+997,01/31/2026,1298,Connie Figueroa,mmccarty@crosby-mejia.org,South Georgia and the South Sandwich Islands,633,Sports,Tennis Racket,5,146.79,733.95,North
+998,02-02-2025,1069,Melissa Brewer,xvasquez@gmail.com,Tuvalu,567,Clothing,T-Shirt,5,913.81,4569.05,West
+999,07/24/2025,1078,Brian Howe,wongkimberly@yahoo.com,Russian Federation,519,Sports,Bicycle,3,574.07,1722.21,North
+1000,01-11-2026,1178,Susan Flowers,oscar80@hotmail.com,Iraq,609,Clothing,Jeans,2,106.4,212.8,North
